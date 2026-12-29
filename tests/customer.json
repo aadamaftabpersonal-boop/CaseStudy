@@ -1,0 +1,75 @@
+{
+ "Base": {
+  "breakeven": "Q2 FY29",
+  "q2fy29": 175.80158350415059,
+  "q4fy29": 1105.2372620158567,
+  "q4fy30": 2804.3907759928306,
+  "equity": 11324.379645050143
+ },
+ "No customer programme": {
+  "breakeven": "Q2 FY29",
+  "q2fy29": 163.7502335041504,
+  "q4fy29": 1090.7756420158566,
+  "q4fy30": 2789.9291559928306,
+  "equity": 11080.648967550143
+ },
+ "Launches only, no pilots": {
+  "breakeven": "Q2 FY29",
+  "q2fy29": 195.54840017081688,
+  "q4fy29": 1128.9334420158566,
+  "q4fy30": 2828.0869559928306,
+  "equity": 11257.721442550144
+ },
+ "Extra sales already in core growth": {
+  "breakeven": "Q2 FY29",
+  "q2fy29": 51.2502335041504,
+  "q4fy29": 955.7756420158566,
+  "q4fy30": 2654.9291559928306,
+  "equity": 11492.523967550143
+ },
+ "Half the freight saving": {
+  "breakeven": "Q3 FY29",
+  "q2fy29": -29.437091764911656,
+  "q4fy29": 833.6432120158561,
+  "q4fy30": 2403.079547492831,
+  "equity": 11793.702437358126
+ },
+ "No freight saving": {
+  "breakeven": "Q3 FY29",
+  "q2fy29": -234.6757670339739,
+  "q4fy29": 562.0491620158564,
+  "q4fy30": 2001.7683189928302,
+  "equity": 12454.935959948412
+ },
+ "No freight saving and extra sales already in core growth": {
+  "breakeven": "Q3 FY29",
+  "q2fy29": -359.2271170339741,
+  "q4fy29": 412.58754201585634,
+  "q4fy30": 1852.3066989928302,
+  "equity": 12772.541902448414
+ },
+ "freight_q4fy29": 543.1881000000004,
+ "freight_share_to_cover_all": 0.2485326906093854,
+ "features": [
+  {
+   "build": 100,
+   "run": 60,
+   "contribution": 75.3588
+  },
+  {
+   "build": 120,
+   "run": 40,
+   "contribution": 62.79900000000001
+  },
+  {
+   "build": 20,
+   "run": 20,
+   "contribution": 6.2799000000000005
+  },
+  {
+   "build": 20,
+   "run": 15,
+   "contribution": 5.02392
+  }
+ ]
+}

@@ -1,0 +1,5716 @@
+{
+ "base": {
+  "breakeven": "Q2 FY29",
+  "q4fy28": -953,
+  "q4fy29": 1105,
+  "q4fy30": 2804,
+  "equity": 11324,
+  "equity_by_year": [
+   7116,
+   4209,
+   0
+  ],
+  "equity_to_base_fy27_debt": 11324,
+  "peak_debt_no_equity": 36576,
+  "fy27_debt": 23528
+ },
+ "own_cash_vs_engine_max_diff": 3.637978807091713e-12,
+ "ablation": {
+  "remove_one": {
+   "Advertising": {
+    "breakeven": "After FY30",
+    "q4fy28": -2804,
+    "q4fy29": -1527,
+    "q4fy30": -607,
+    "equity": 18341,
+    "equity_by_year": [
+     8733,
+     6614,
+     2994
+    ],
+    "equity_to_base_fy27_debt": 18938,
+    "peak_debt_no_equity": 45110,
+    "fy27_debt": 24274,
+    "d_q4fy29": -2632.4,
+    "d_equity": 7017,
+    "d_breakeven_q": 7
+   },
+   "Core growth": {
+    "breakeven": "Q2 FY30",
+    "q4fy28": -2053,
+    "q4fy29": -484,
+    "q4fy30": 713,
+    "equity": 15488,
+    "equity_by_year": [
+     8080,
+     5655,
+     1752
+    ],
+    "equity_to_base_fy27_debt": 15847,
+    "peak_debt_no_equity": 41728,
+    "fy27_debt": 23978,
+    "d_q4fy29": -1589.4,
+    "d_equity": 4163,
+    "d_breakeven_q": 4
+   },
+   "Zero-commission fashion": {
+    "breakeven": "Q4 FY28",
+    "q4fy28": 391,
+    "q4fy29": 2449,
+    "q4fy30": 4148,
+    "equity": 8435,
+    "equity_by_year": [
+     5671,
+     2764,
+     0
+    ],
+    "equity_to_base_fy27_debt": 7528,
+    "peak_debt_no_equity": 31523,
+    "fy27_debt": 22521,
+    "d_q4fy29": 1343.8,
+    "d_equity": -2889,
+    "d_breakeven_q": -2
+   },
+   "Seller services": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1072,
+    "q4fy29": 867,
+    "q4fy30": 2566,
+    "equity": 11639,
+    "equity_by_year": [
+     7175,
+     4417,
+     46
+    ],
+    "equity_to_base_fy27_debt": 11639,
+    "peak_debt_no_equity": 37116,
+    "fy27_debt": 23528,
+    "d_q4fy29": -238.2,
+    "d_equity": 314,
+    "d_breakeven_q": 1
+   },
+   "Freight": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1229,
+    "q4fy29": 562,
+    "q4fy30": 2002,
+    "equity": 12455,
+    "equity_by_year": [
+     7289,
+     4652,
+     514
+    ],
+    "equity_to_base_fy27_debt": 12455,
+    "peak_debt_no_equity": 37979,
+    "fy27_debt": 23528,
+    "d_q4fy29": -543.2,
+    "d_equity": 1131,
+    "d_breakeven_q": 1
+   },
+   "Overhead": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1353,
+    "q4fy29": 705,
+    "q4fy30": 2404,
+    "equity": 12182,
+    "equity_by_year": [
+     7366,
+     4609,
+     208
+    ],
+    "equity_to_base_fy27_debt": 12182,
+    "peak_debt_no_equity": 37719,
+    "fy27_debt": 23528,
+    "d_q4fy29": -400.0,
+    "d_equity": 858,
+    "d_breakeven_q": 1
+   },
+   "Cleartrip": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1177,
+    "q4fy29": 657,
+    "q4fy30": 2356,
+    "equity": 12084,
+    "equity_by_year": [
+     7200,
+     4629,
+     256
+    ],
+    "equity_to_base_fy27_debt": 12084,
+    "peak_debt_no_equity": 37588,
+    "fy27_debt": 23528,
+    "d_q4fy29": -448.0,
+    "d_equity": 760,
+    "d_breakeven_q": 1
+   },
+   "super.money": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1123,
+    "q4fy29": 935,
+    "q4fy30": 2634,
+    "equity": 11601,
+    "equity_by_year": [
+     7222,
+     4379,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11601,
+    "peak_debt_no_equity": 37063,
+    "fy27_debt": 23528,
+    "d_q4fy29": -170.5,
+    "d_equity": 277,
+    "d_breakeven_q": 0
+   },
+   "Myntra": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1083,
+    "q4fy29": 844,
+    "q4fy30": 2543,
+    "equity": 11687,
+    "equity_by_year": [
+     7197,
+     4421,
+     69
+    ],
+    "equity_to_base_fy27_debt": 11687,
+    "peak_debt_no_equity": 37169,
+    "fy27_debt": 23528,
+    "d_q4fy29": -261.0,
+    "d_equity": 363,
+    "d_breakeven_q": 1
+   },
+   "Minutes": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -685,
+    "q4fy29": 1084,
+    "q4fy30": 2375,
+    "equity": 10805,
+    "equity_by_year": [
+     6714,
+     4065,
+     26
+    ],
+    "equity_to_base_fy27_debt": 10426,
+    "peak_debt_no_equity": 35677,
+    "fy27_debt": 23055,
+    "d_q4fy29": -20.8,
+    "d_equity": -519,
+    "d_breakeven_q": 0
+   },
+   "Customer programme": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -960,
+    "q4fy29": 1091,
+    "q4fy30": 2790,
+    "equity": 11341,
+    "equity_by_year": [
+     7119,
+     4221,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11341,
+    "peak_debt_no_equity": 36609,
+    "fy27_debt": 23528,
+    "d_q4fy29": -14.5,
+    "d_equity": 16,
+    "d_breakeven_q": 0
+   },
+   "Delivery GST": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -803,
+    "q4fy29": 1255,
+    "q4fy30": 2954,
+    "equity": 11012,
+    "equity_by_year": [
+     6960,
+     4052,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10956,
+    "peak_debt_no_equity": 35996,
+    "fy27_debt": 23466,
+    "d_q4fy29": 150.0,
+    "d_equity": -312,
+    "d_breakeven_q": 0
+   },
+   "Cost inflation": {
+    "breakeven": "Q1 FY29",
+    "q4fy28": -453,
+    "q4fy29": 1855,
+    "q4fy30": 3804,
+    "equity": 10231,
+    "equity_by_year": [
+     6694,
+     3537,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10090,
+    "peak_debt_no_equity": 34272,
+    "fy27_debt": 23372,
+    "d_q4fy29": 750.0,
+    "d_equity": -1094,
+    "d_breakeven_q": -1
+   }
+  },
+  "do_nothing": {
+   "breakeven": "After FY30",
+   "q4fy28": -2969,
+   "q4fy29": -2969,
+   "q4fy30": -2969,
+   "equity": 20415,
+   "equity_by_year": [
+    8031,
+    7511,
+    4872
+   ],
+   "equity_to_base_fy27_debt": 20011,
+   "peak_debt_no_equity": 45876,
+   "fy27_debt": 23023
+  },
+  "add_one_to_nothing": {
+   "Advertising": {
+    "breakeven": "Q2 FY30",
+    "q4fy28": -1118,
+    "q4fy29": -337,
+    "q4fy30": 442,
+    "equity": 13206,
+    "equity_by_year": [
+     6414,
+     5106,
+     1686
+    ],
+    "equity_to_base_fy27_debt": 12205,
+    "peak_debt_no_equity": 37341,
+    "fy27_debt": 22277,
+    "d_q4fy29": 2632.4,
+    "d_equity": -7209,
+    "d_breakeven_q": -3
+   },
+   "Core growth": {
+    "breakeven": "After FY30",
+    "q4fy28": -1869,
+    "q4fy29": -1380,
+    "q4fy30": -877,
+    "equity": 16060,
+    "equity_by_year": [
+     7067,
+     6065,
+     2928
+    ],
+    "equity_to_base_fy27_debt": 15296,
+    "peak_debt_no_equity": 40724,
+    "fy27_debt": 22574,
+    "d_q4fy29": 1589.4,
+    "d_equity": -4355,
+    "d_breakeven_q": 0
+   },
+   "Zero-commission fashion": {
+    "breakeven": "After FY30",
+    "q4fy28": -4313,
+    "q4fy29": -4313,
+    "q4fy30": -4313,
+    "equity": 24749,
+    "equity_by_year": [
+     9476,
+     8956,
+     6317
+    ],
+    "equity_to_base_fy27_debt": 25151,
+    "peak_debt_no_equity": 51665,
+    "fy27_debt": 24031,
+    "d_q4fy29": -1343.8,
+    "d_equity": 4334,
+    "d_breakeven_q": 0
+   },
+   "Seller services": {
+    "breakeven": "After FY30",
+    "q4fy28": -2850,
+    "q4fy29": -2731,
+    "q4fy30": -2731,
+    "equity": 19909,
+    "equity_by_year": [
+     7972,
+     7303,
+     4634
+    ],
+    "equity_to_base_fy27_debt": 19504,
+    "peak_debt_no_equity": 45336,
+    "fy27_debt": 23023,
+    "d_q4fy29": 238.2,
+    "d_equity": -506,
+    "d_breakeven_q": 0
+   },
+   "Freight": {
+    "breakeven": "After FY30",
+    "q4fy28": -2693,
+    "q4fy29": -2426,
+    "q4fy30": -2166,
+    "equity": 19093,
+    "equity_by_year": [
+     7858,
+     7068,
+     4167
+    ],
+    "equity_to_base_fy27_debt": 18688,
+    "peak_debt_no_equity": 44472,
+    "fy27_debt": 23023,
+    "d_q4fy29": 543.2,
+    "d_equity": -1322,
+    "d_breakeven_q": 0
+   },
+   "Overhead": {
+    "breakeven": "After FY30",
+    "q4fy28": -2569,
+    "q4fy29": -2569,
+    "q4fy30": -2569,
+    "equity": 19365,
+    "equity_by_year": [
+     7781,
+     7111,
+     4472
+    ],
+    "equity_to_base_fy27_debt": 18961,
+    "peak_debt_no_equity": 44733,
+    "fy27_debt": 23023,
+    "d_q4fy29": 400.0,
+    "d_equity": -1050,
+    "d_breakeven_q": 0
+   },
+   "Cleartrip": {
+    "breakeven": "After FY30",
+    "q4fy28": -2745,
+    "q4fy29": -2521,
+    "q4fy30": -2521,
+    "equity": 19463,
+    "equity_by_year": [
+     7947,
+     7091,
+     4424
+    ],
+    "equity_to_base_fy27_debt": 19059,
+    "peak_debt_no_equity": 44864,
+    "fy27_debt": 23023,
+    "d_q4fy29": 448.0,
+    "d_equity": -952,
+    "d_breakeven_q": 0
+   },
+   "super.money": {
+    "breakeven": "After FY30",
+    "q4fy28": -2798,
+    "q4fy29": -2798,
+    "q4fy30": -2798,
+    "equity": 19967,
+    "equity_by_year": [
+     7925,
+     7341,
+     4702
+    ],
+    "equity_to_base_fy27_debt": 19563,
+    "peak_debt_no_equity": 45389,
+    "fy27_debt": 23023,
+    "d_q4fy29": 170.5,
+    "d_equity": -448,
+    "d_breakeven_q": 0
+   },
+   "Myntra": {
+    "breakeven": "After FY30",
+    "q4fy28": -2838,
+    "q4fy29": -2708,
+    "q4fy30": -2708,
+    "equity": 19860,
+    "equity_by_year": [
+     7950,
+     7299,
+     4611
+    ],
+    "equity_to_base_fy27_debt": 19456,
+    "peak_debt_no_equity": 45283,
+    "fy27_debt": 23023,
+    "d_q4fy29": 261.0,
+    "d_equity": -555,
+    "d_breakeven_q": 0
+   },
+   "Minutes": {
+    "breakeven": "After FY30",
+    "q4fy28": -3237,
+    "q4fy29": -2948,
+    "q4fy30": -2540,
+    "equity": 20742,
+    "equity_by_year": [
+     8433,
+     7655,
+     4654
+    ],
+    "equity_to_base_fy27_debt": 20717,
+    "peak_debt_no_equity": 46775,
+    "fy27_debt": 23496,
+    "d_q4fy29": 20.8,
+    "d_equity": 327,
+    "d_breakeven_q": 0
+   },
+   "Customer programme": {
+    "breakeven": "After FY30",
+    "q4fy28": -2962,
+    "q4fy29": -2955,
+    "q4fy30": -2955,
+    "equity": 20384,
+    "equity_by_year": [
+     8028,
+     7499,
+     4858
+    ],
+    "equity_to_base_fy27_debt": 19980,
+    "peak_debt_no_equity": 45843,
+    "fy27_debt": 23023,
+    "d_q4fy29": 14.5,
+    "d_equity": -31,
+    "d_breakeven_q": 0
+   },
+   "Delivery GST": {
+    "breakeven": "After FY30",
+    "q4fy28": -3119,
+    "q4fy29": -3119,
+    "q4fy30": -3119,
+    "equity": 20884,
+    "equity_by_year": [
+     8188,
+     7668,
+     5029
+    ],
+    "equity_to_base_fy27_debt": 20529,
+    "peak_debt_no_equity": 46455,
+    "fy27_debt": 23085,
+    "d_q4fy29": -150.0,
+    "d_equity": 469,
+    "d_breakeven_q": 0
+   },
+   "Cost inflation": {
+    "breakeven": "After FY30",
+    "q4fy28": -3469,
+    "q4fy29": -3719,
+    "q4fy30": -3969,
+    "equity": 22431,
+    "equity_by_year": [
+     8453,
+     8183,
+     5794
+    ],
+    "equity_to_base_fy27_debt": 22151,
+    "peak_debt_no_equity": 48203,
+    "fy27_debt": 23179,
+    "d_q4fy29": -750.0,
+    "d_equity": 2016,
+    "d_breakeven_q": 0
+   }
+  },
+  "pairs": {
+   "max_abs_interaction_q4fy29": 0,
+   "max_abs_interaction_equity": 1444.5850000000064,
+   "largest_equity": [
+    [
+     -1445,
+     "Advertising",
+     "Zero-commission fashion"
+    ],
+    [
+     -1445,
+     "Core growth",
+     "Zero-commission fashion"
+    ],
+    [
+     -922,
+     "Advertising",
+     "Cost inflation"
+    ],
+    [
+     -922,
+     "Core growth",
+     "Cost inflation"
+    ],
+    [
+     -514,
+     "Zero-commission fashion",
+     "Freight"
+    ]
+   ],
+   "pairs_with_breakeven_interaction": 30,
+   "largest_breakeven": [
+    [
+     -4,
+     "Advertising",
+     "Core growth"
+    ],
+    [
+     -2,
+     "Advertising",
+     "Zero-commission fashion"
+    ],
+    [
+     -2,
+     "Core growth",
+     "Zero-commission fashion"
+    ],
+    [
+     2,
+     "Core growth",
+     "Freight"
+    ],
+    [
+     -1,
+     "Advertising",
+     "Seller services"
+    ]
+   ]
+  },
+  "shapley": {
+   "q4fy29": {
+    "Advertising": 2632.448,
+    "Core growth": 1589.416,
+    "Zero-commission fashion": -1343.8,
+    "Seller services": 238.224,
+    "Freight": 543.188,
+    "Overhead": 400.0,
+    "Cleartrip": 448.0,
+    "super.money": 170.5,
+    "Myntra": 261.0,
+    "Minutes": 20.8,
+    "Customer programme": 14.462,
+    "Delivery GST": -150.0,
+    "Cost inflation": -750.0
+   },
+   "breakeven_quarters": {
+    "Advertising": -4.803,
+    "Core growth": -2.284,
+    "Zero-commission fashion": 1.763,
+    "Seller services": -0.331,
+    "Freight": -0.731,
+    "Overhead": -0.569,
+    "Cleartrip": -0.582,
+    "super.money": -0.205,
+    "Myntra": -0.345,
+    "Minutes": -0.018,
+    "Customer programme": -0.019,
+    "Delivery GST": 0.176,
+    "Cost inflation": 0.947
+   },
+   "equity": {
+    "Advertising": -6992.628,
+    "Core growth": -4145.211,
+    "Zero-commission fashion": 3948.143,
+    "Seller services": -459.697,
+    "Freight": -1220.267,
+    "Overhead": -983.504,
+    "Cleartrip": -879.962,
+    "super.money": -411.421,
+    "Myntra": -505.221,
+    "Minutes": 371.202,
+    "Customer programme": -27.657,
+    "Delivery GST": 433.513,
+    "Cost inflation": 1782.049
+   },
+   "note": "q4fy29 is additive, so Shapley = remove-one = add-one; breakeven date and equity are not additive"
+  },
+  "bridge_q4fy29": {
+   "Advertising": 2632.4,
+   "Core growth": 1589.4,
+   "Zero-commission fashion": -1343.8,
+   "Seller services": 238.2,
+   "Freight": 543.2,
+   "Overhead": 400.0,
+   "Cleartrip": 448.0,
+   "super.money": 170.5,
+   "Myntra": 261.0,
+   "Minutes": 20.8,
+   "Customer programme": 14.5,
+   "Delivery GST": -150.0,
+   "Cost inflation": -750.0
+  },
+  "groups": {
+   "headwinds only": {
+    "breakeven": "After FY30",
+    "q4fy28": -4963,
+    "q4fy29": -5213,
+    "q4fy30": -5463,
+    "equity": 27233,
+    "equity_by_year": [
+     10054,
+     9784,
+     7395
+    ],
+    "equity_to_base_fy27_debt": 27810,
+    "peak_debt_no_equity": 54572,
+    "fy27_debt": 24249,
+    "d_q4fy29": -6318.0,
+    "d_equity": 15909,
+    "d_breakeven_q": 7
+   },
+   "headwinds + management actions": {
+    "breakeven": "After FY30",
+    "q4fy28": -3904,
+    "q4fy29": -3117,
+    "q4fy30": -2699,
+    "equity": 22697,
+    "equity_by_year": [
+     9698,
+     8061,
+     4939
+    ],
+    "equity_to_base_fy27_debt": 23652,
+    "peak_debt_no_equity": 50262,
+    "fy27_debt": 24723,
+    "d_q4fy29": -4221.9,
+    "d_equity": 11372,
+    "d_breakeven_q": 7
+   },
+   "headwinds + market growth": {
+    "breakeven": "Q4 FY30",
+    "q4fy28": -2012,
+    "q4fy29": -991,
+    "q4fy30": 40,
+    "equity": 15669,
+    "equity_by_year": [
+     7472,
+     5932,
+     2265
+    ],
+    "equity_to_base_fy27_debt": 15290,
+    "peak_debt_no_equity": 40886,
+    "fy27_debt": 23055,
+    "d_q4fy29": -2096.2,
+    "d_equity": 4345,
+    "d_breakeven_q": 6
+   },
+   "management actions, no headwinds": {
+    "breakeven": "After FY30",
+    "q4fy28": -1910,
+    "q4fy29": -873,
+    "q4fy30": -205,
+    "equity": 15879,
+    "equity_by_year": [
+     7675,
+     5788,
+     2416
+    ],
+    "equity_to_base_fy27_debt": 15853,
+    "peak_debt_no_equity": 41566,
+    "fy27_debt": 23496,
+    "d_q4fy29": -1978.1,
+    "d_equity": 4554,
+    "d_breakeven_q": 7
+   },
+   "market growth, no headwinds": {
+    "breakeven": "Q1 FY29",
+    "q4fy28": -18,
+    "q4fy29": 1253,
+    "q4fy30": 2534,
+    "equity": 9109,
+    "equity_by_year": [
+     5449,
+     3659,
+     0
+    ],
+    "equity_to_base_fy27_debt": 7579,
+    "peak_debt_no_equity": 32189,
+    "fy27_debt": 21828,
+    "d_q4fy29": 147.6,
+    "d_equity": -2216,
+    "d_breakeven_q": -1
+   },
+   "growth + headwinds, Minutes expansion resumed (true do-not-act case)": {
+    "breakeven": "After FY30",
+    "q4fy28": -2546,
+    "q4fy29": -1450,
+    "q4fy30": -328,
+    "equity": 19145,
+    "equity_by_year": [
+     10439,
+     6231,
+     2475
+    ],
+    "equity_to_base_fy27_debt": 19145,
+    "peak_debt_no_equity": 45489,
+    "fy27_debt": 23528,
+    "d_q4fy29": -2555.1,
+    "d_equity": 7821,
+    "d_breakeven_q": 7
+   },
+   "full plan but Minutes ungated": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1219,
+    "q4fy29": 625,
+    "q4fy30": 2007,
+    "equity": 14282,
+    "equity_by_year": [
+     9681,
+     4364,
+     237
+    ],
+    "equity_to_base_fy27_debt": 14282,
+    "peak_debt_no_equity": 40279,
+    "fy27_debt": 23528,
+    "d_q4fy29": -479.8,
+    "d_equity": 2957,
+    "d_breakeven_q": 1
+   }
+  },
+  "split": {
+   "management": 2096,
+   "growth": 4222,
+   "headwinds": -2244,
+   "net_improvement": 4074,
+   "management_share_of_gross": 0.332,
+   "growth_share_of_gross": 0.668,
+   "minutes_gating_vs_ungated_q4fy29": 480,
+   "portfolio_three": 880,
+   "portfolio_share_of_5891": 0.149,
+   "portfolio_share_of_2969": 0.296
+  }
+ },
+ "tornado": {
+  "All ad inputs": {
+   "Downside": {
+    "breakeven": "Q2 FY30",
+    "q4fy28": -1953,
+    "q4fy29": -329,
+    "q4fy30": 906,
+    "equity": 15068,
+    "equity_by_year": [
+     7987,
+     5514,
+     1567
+    ],
+    "equity_to_base_fy27_debt": 15386,
+    "peak_debt_no_equity": 41223,
+    "fy27_debt": 23926,
+    "d_q4fy29": -1434.6,
+    "d_equity": 3744,
+    "d_breakeven_q": 4
+   },
+   "Upside": {
+    "breakeven": "Q3 FY28",
+    "q4fy28": 1104,
+    "q4fy29": 4237,
+    "q4fy30": 7051,
+    "equity": 6772,
+    "equity_by_year": [
+     5352,
+     1420,
+     0
+    ],
+    "equity_to_base_fy27_debt": 6074,
+    "peak_debt_no_equity": 30060,
+    "fy27_debt": 22753,
+    "d_q4fy29": 3131.7,
+    "d_equity": -4552,
+    "d_breakeven_q": -3
+   },
+   "swing_q4fy29": 4566.3,
+   "swing_equity": 8296,
+   "inputs": {
+    "Downside": [
+     0.15,
+     0.13,
+     0.11,
+     0.09,
+     0.4,
+     0.4
+    ],
+    "Base": [
+     0.22,
+     0.18,
+     0.15,
+     0.13,
+     0.5,
+     0.3
+    ],
+    "Upside": [
+     0.28,
+     0.23,
+     0.2,
+     0.17,
+     0.7,
+     0.2
+    ]
+   }
+  },
+  "All ad growth years": {
+   "Downside": {
+    "breakeven": "Q4 FY29",
+    "q4fy28": -1563,
+    "q4fy29": 220,
+    "q4fy30": 1599,
+    "equity": 13568,
+    "equity_by_year": [
+     7645,
+     5010,
+     913
+    ],
+    "equity_to_base_fy27_debt": 13759,
+    "peak_debt_no_equity": 39441,
+    "fy27_debt": 23767,
+    "d_q4fy29": -885.6,
+    "d_equity": 2244,
+    "d_breakeven_q": 2
+   },
+   "Upside": {
+    "breakeven": "Q1 FY29",
+    "q4fy28": -362,
+    "q4fy29": 2075,
+    "q4fy30": 4179,
+    "equity": 9988,
+    "equity_by_year": [
+     6620,
+     3368,
+     0
+    ],
+    "equity_to_base_fy27_debt": 9803,
+    "peak_debt_no_equity": 33973,
+    "fy27_debt": 23323,
+    "d_q4fy29": 970.1,
+    "d_equity": -1336,
+    "d_breakeven_q": -1
+   },
+   "swing_q4fy29": 1855.7,
+   "swing_equity": 3580,
+   "inputs": {
+    "Downside": [
+     0.15,
+     0.13,
+     0.11,
+     0.09
+    ],
+    "Base": [
+     0.22,
+     0.18,
+     0.15,
+     0.13
+    ],
+    "Upside": [
+     0.28,
+     0.23,
+     0.2,
+     0.17
+    ]
+   }
+  },
+  "adf": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1323,
+    "q4fy29": 579,
+    "q4fy30": 2122,
+    "equity": 12574,
+    "equity_by_year": [
+     7439,
+     4690,
+     445
+    ],
+    "equity_to_base_fy27_debt": 12694,
+    "peak_debt_no_equity": 38283,
+    "fy27_debt": 23678,
+    "d_q4fy29": -526.5,
+    "d_equity": 1250,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q1 FY29",
+    "q4fy28": -212,
+    "q4fy29": 2158,
+    "q4fy30": 4169,
+    "equity": 9715,
+    "equity_by_year": [
+     6469,
+     3246,
+     0
+    ],
+    "equity_to_base_fy27_debt": 9447,
+    "peak_debt_no_equity": 33593,
+    "fy27_debt": 23230,
+    "d_q4fy29": 1053.0,
+    "d_equity": -1609,
+    "d_breakeven_q": -1
+   },
+   "swing_q4fy29": 1579.5,
+   "swing_equity": 2859,
+   "inputs": {
+    "Downside": [
+     0.4
+    ],
+    "Base": [
+     0.5
+    ],
+    "Upside": [
+     0.7
+    ]
+   }
+  },
+  "mov": {
+   "Downside": {
+    "breakeven": "Q4 FY29",
+    "q4fy28": -1753,
+    "q4fy29": 305,
+    "q4fy30": 2004,
+    "equity": 13772,
+    "equity_by_year": [
+     7996,
+     5089,
+     688
+    ],
+    "equity_to_base_fy27_debt": 14412,
+    "peak_debt_no_equity": 40289,
+    "fy27_debt": 24328,
+    "d_q4fy29": -800.0,
+    "d_equity": 2448,
+    "d_breakeven_q": 2
+   },
+   "Upside": {
+    "breakeven": "Q1 FY29",
+    "q4fy28": -353,
+    "q4fy29": 1705,
+    "q4fy30": 3404,
+    "equity": 10004,
+    "equity_by_year": [
+     6456,
+     3549,
+     0
+    ],
+    "equity_to_base_fy27_debt": 9464,
+    "peak_debt_no_equity": 33791,
+    "fy27_debt": 22928,
+    "d_q4fy29": 600.0,
+    "d_equity": -1320,
+    "d_breakeven_q": -1
+   },
+   "swing_q4fy29": 1400.0,
+   "swing_equity": 3768,
+   "inputs": {
+    "Downside": [
+     2000.0
+    ],
+    "Base": [
+     1200.0
+    ],
+    "Upside": [
+     600.0
+    ]
+   }
+  },
+  "comm": {
+   "Downside": {
+    "breakeven": "Q4 FY29",
+    "q4fy28": -1625,
+    "q4fy29": 433,
+    "q4fy30": 2132,
+    "equity": 13299,
+    "equity_by_year": [
+     7838,
+     4931,
+     530
+    ],
+    "equity_to_base_fy27_debt": 13702,
+    "peak_debt_no_equity": 39471,
+    "fy27_debt": 24032,
+    "d_q4fy29": -671.9,
+    "d_equity": 1975,
+    "d_breakeven_q": 2
+   },
+   "Upside": {
+    "breakeven": "Q1 FY29",
+    "q4fy28": -415,
+    "q4fy29": 1643,
+    "q4fy30": 3342,
+    "equity": 10169,
+    "equity_by_year": [
+     6538,
+     3631,
+     0
+    ],
+    "equity_to_base_fy27_debt": 9806,
+    "peak_debt_no_equity": 34260,
+    "fy27_debt": 23125,
+    "d_q4fy29": 537.5,
+    "d_equity": -1156,
+    "d_breakeven_q": -1
+   },
+   "swing_q4fy29": 1209.4,
+   "swing_equity": 3131,
+   "inputs": {
+    "Downside": [
+     0.3
+    ],
+    "Base": [
+     0.2
+    ],
+    "Upside": [
+     0.12
+    ]
+   }
+  },
+  "ads27": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1359,
+    "q4fy29": 638,
+    "q4fy30": 2276,
+    "equity": 12535,
+    "equity_by_year": [
+     7522,
+     4676,
+     337
+    ],
+    "equity_to_base_fy27_debt": 12726,
+    "peak_debt_no_equity": 38350,
+    "fy27_debt": 23767,
+    "d_q4fy29": -467.5,
+    "d_equity": 1211,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -597,
+    "q4fy29": 1514,
+    "q4fy30": 3266,
+    "equity": 10561,
+    "equity_by_year": [
+     6761,
+     3800,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10376,
+    "peak_debt_no_equity": 35029,
+    "fy27_debt": 23323,
+    "d_q4fy29": 408.9,
+    "d_equity": -764,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 876.4,
+   "swing_equity": 1975,
+   "inputs": {
+    "Downside": [
+     0.15
+    ],
+    "Base": [
+     0.22
+    ],
+    "Upside": [
+     0.28
+    ]
+   }
+  },
+  "All core growth years": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1250,
+    "q4fy29": 659,
+    "q4fy30": 2186,
+    "equity": 12356,
+    "equity_by_year": [
+     7376,
+     4609,
+     372
+    ],
+    "equity_to_base_fy27_debt": 12452,
+    "peak_debt_no_equity": 38015,
+    "fy27_debt": 23649,
+    "d_q4fy29": -445.9,
+    "d_equity": 1032,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -694,
+    "q4fy29": 1526,
+    "q4fy30": 3421,
+    "equity": 10741,
+    "equity_by_year": [
+     6898,
+     3842,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10659,
+    "peak_debt_no_equity": 35271,
+    "fy27_debt": 23438,
+    "d_q4fy29": 420.4,
+    "d_equity": -584,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 866.3,
+   "swing_equity": 1616,
+   "inputs": {
+    "Downside": [
+     0.11,
+     0.1,
+     0.09,
+     0.08
+    ],
+    "Base": [
+     0.15,
+     0.13,
+     0.12,
+     0.11
+    ],
+    "Upside": [
+     0.18,
+     0.16,
+     0.15,
+     0.14
+    ]
+   }
+  },
+  "reinv": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1217,
+    "q4fy29": 729,
+    "q4fy30": 2317,
+    "equity": 12162,
+    "equity_by_year": [
+     7347,
+     4552,
+     263
+    ],
+    "equity_to_base_fy27_debt": 12247,
+    "peak_debt_no_equity": 37795,
+    "fy27_debt": 23635,
+    "d_q4fy29": -376.1,
+    "d_equity": 838,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -688,
+    "q4fy29": 1481,
+    "q4fy30": 3292,
+    "equity": 10750,
+    "equity_by_year": [
+     6885,
+     3865,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10654,
+    "peak_debt_no_equity": 35357,
+    "fy27_debt": 23422,
+    "d_q4fy29": 376.1,
+    "d_equity": -575,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 752.2,
+   "swing_equity": 1413,
+   "inputs": {
+    "Downside": [
+     0.4
+    ],
+    "Base": [
+     0.3
+    ],
+    "Upside": [
+     0.2
+    ]
+   }
+  },
+  "infl": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1253,
+    "q4fy29": 655,
+    "q4fy30": 2204,
+    "equity": 12342,
+    "equity_by_year": [
+     7369,
+     4612,
+     361
+    ],
+    "equity_to_base_fy27_debt": 12417,
+    "peak_debt_no_equity": 37973,
+    "fy27_debt": 23622,
+    "d_q4fy29": -450.0,
+    "d_equity": 1017,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -753,
+    "q4fy29": 1405,
+    "q4fy30": 3204,
+    "equity": 10887,
+    "equity_by_year": [
+     6947,
+     3940,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10831,
+    "peak_debt_no_equity": 35645,
+    "fy27_debt": 23466,
+    "d_q4fy29": 300.0,
+    "d_equity": -438,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 750.0,
+   "swing_equity": 1455,
+   "inputs": {
+    "Downside": [
+     400.0
+    ],
+    "Base": [
+     250.0
+    ],
+    "Upside": [
+     150.0
+    ]
+   }
+  },
+  "corem": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1173,
+    "q4fy29": 787,
+    "q4fy30": 2386,
+    "equity": 12004,
+    "equity_by_year": [
+     7309,
+     4498,
+     197
+    ],
+    "equity_to_base_fy27_debt": 12075,
+    "peak_debt_no_equity": 37606,
+    "fy27_debt": 23618,
+    "d_q4fy29": -317.9,
+    "d_equity": 679,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -733,
+    "q4fy29": 1423,
+    "q4fy30": 3223,
+    "equity": 10842,
+    "equity_by_year": [
+     6923,
+     3919,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10761,
+    "peak_debt_no_equity": 35546,
+    "fy27_debt": 23439,
+    "d_q4fy29": 317.9,
+    "d_equity": -482,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 635.8,
+   "swing_equity": 1161,
+   "inputs": {
+    "Downside": [
+     0.08
+    ],
+    "Base": [
+     0.1
+    ],
+    "Upside": [
+     0.12
+    ]
+   }
+  },
+  "og": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1043,
+    "q4fy29": 878,
+    "q4fy30": 2368,
+    "equity": 11711,
+    "equity_by_year": [
+     7171,
+     4380,
+     160
+    ],
+    "equity_to_base_fy27_debt": 11711,
+    "peak_debt_no_equity": 37183,
+    "fy27_debt": 23528,
+    "d_q4fy29": -227.7,
+    "d_equity": 386,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -807,
+    "q4fy29": 1509,
+    "q4fy30": 3656,
+    "equity": 10943,
+    "equity_by_year": [
+     7028,
+     3914,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10943,
+    "peak_debt_no_equity": 35481,
+    "fy27_debt": 23528,
+    "d_q4fy29": 403.7,
+    "d_equity": -382,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 631.4,
+   "swing_equity": 768,
+   "inputs": {
+    "Downside": [
+     0.03
+    ],
+    "Base": [
+     0.05
+    ],
+    "Upside": [
+     0.08
+    ]
+   }
+  },
+  "ov26": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1253,
+    "q4fy29": 805,
+    "q4fy30": 2504,
+    "equity": 12122,
+    "equity_by_year": [
+     7446,
+     4539,
+     138
+    ],
+    "equity_to_base_fy27_debt": 12362,
+    "peak_debt_no_equity": 37968,
+    "fy27_debt": 23828,
+    "d_q4fy29": -300.0,
+    "d_equity": 798,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -653,
+    "q4fy29": 1405,
+    "q4fy30": 3104,
+    "equity": 10664,
+    "equity_by_year": [
+     6786,
+     3879,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10394,
+    "peak_debt_no_equity": 35184,
+    "fy27_debt": 23228,
+    "d_q4fy29": 300.0,
+    "d_equity": -660,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 600.0,
+   "swing_equity": 1458,
+   "inputs": {
+    "Downside": [
+     400.0
+    ],
+    "Base": [
+     700.0
+    ],
+    "Upside": [
+     1000.0
+    ]
+   }
+  },
+  "frt": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1091,
+    "q4fy29": 836,
+    "q4fy30": 2409,
+    "equity": 11788,
+    "equity_by_year": [
+     7202,
+     4429,
+     157
+    ],
+    "equity_to_base_fy27_debt": 11788,
+    "peak_debt_no_equity": 37272,
+    "fy27_debt": 23528,
+    "d_q4fy29": -269.5,
+    "d_equity": 464,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -815,
+    "q4fy29": 1371,
+    "q4fy30": 3188,
+    "equity": 11019,
+    "equity_by_year": [
+     7029,
+     3990,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11019,
+    "peak_debt_no_equity": 35891,
+    "fy27_debt": 23528,
+    "d_q4fy29": 265.4,
+    "d_equity": -305,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 534.9,
+   "swing_equity": 769,
+   "inputs": {
+    "Downside": [
+     0.015
+    ],
+    "Base": [
+     0.03
+    ],
+    "Upside": [
+     0.045
+    ]
+   }
+  },
+  "ads28": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1174,
+    "q4fy29": 851,
+    "q4fy30": 2518,
+    "equity": 11781,
+    "equity_by_year": [
+     7249,
+     4450,
+     82
+    ],
+    "equity_to_base_fy27_debt": 11781,
+    "peak_debt_no_equity": 37277,
+    "fy27_debt": 23528,
+    "d_q4fy29": -253.9,
+    "d_equity": 457,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -732,
+    "q4fy29": 1359,
+    "q4fy30": 3091,
+    "equity": 10951,
+    "equity_by_year": [
+     6984,
+     3968,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10951,
+    "peak_debt_no_equity": 35877,
+    "fy27_debt": 23528,
+    "d_q4fy29": 253.9,
+    "d_equity": -373,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 507.8,
+   "swing_equity": 830,
+   "inputs": {
+    "Downside": [
+     0.13
+    ],
+    "Base": [
+     0.18
+    ],
+    "Upside": [
+     0.23
+    ]
+   }
+  },
+  "ads29": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 897,
+    "q4fy30": 2569,
+    "equity": 11484,
+    "equity_by_year": [
+     7116,
+     4335,
+     33
+    ],
+    "equity_to_base_fy27_debt": 11484,
+    "peak_debt_no_equity": 36940,
+    "fy27_debt": 23528,
+    "d_q4fy29": -208.4,
+    "d_equity": 160,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1366,
+    "q4fy30": 3099,
+    "equity": 11168,
+    "equity_by_year": [
+     7116,
+     4052,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11168,
+    "peak_debt_no_equity": 36123,
+    "fy27_debt": 23528,
+    "d_q4fy29": 260.5,
+    "d_equity": -157,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 468.9,
+   "swing_equity": 317,
+   "inputs": {
+    "Downside": [
+     0.11
+    ],
+    "Base": [
+     0.15
+    ],
+    "Upside": [
+     0.2
+    ]
+   }
+  },
+  "cpo": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1046,
+    "q4fy29": 897,
+    "q4fy30": 2433,
+    "equity": 11662,
+    "equity_by_year": [
+     7175,
+     4371,
+     115
+    ],
+    "equity_to_base_fy27_debt": 11670,
+    "peak_debt_no_equity": 37144,
+    "fy27_debt": 23539,
+    "d_q4fy29": -208.3,
+    "d_equity": 337,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -860,
+    "q4fy29": 1314,
+    "q4fy30": 3176,
+    "equity": 11103,
+    "equity_by_year": [
+     7056,
+     4046,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11093,
+    "peak_debt_no_equity": 36008,
+    "fy27_debt": 23518,
+    "d_q4fy29": 208.3,
+    "d_equity": -222,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 416.6,
+   "swing_equity": 559,
+   "inputs": {
+    "Downside": [
+     15.0
+    ],
+    "Base": [
+     25.0
+    ],
+    "Upside": [
+     35.0
+    ]
+   }
+  },
+  "ovh": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1153,
+    "q4fy29": 905,
+    "q4fy30": 2604,
+    "equity": 11657,
+    "equity_by_year": [
+     7241,
+     4409,
+     8
+    ],
+    "equity_to_base_fy27_debt": 11657,
+    "peak_debt_no_equity": 37147,
+    "fy27_debt": 23528,
+    "d_q4fy29": -200.0,
+    "d_equity": 333,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -753,
+    "q4fy29": 1305,
+    "q4fy30": 3004,
+    "equity": 10999,
+    "equity_by_year": [
+     6991,
+     4009,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10999,
+    "peak_debt_no_equity": 36005,
+    "fy27_debt": 23528,
+    "d_q4fy29": 200.0,
+    "d_equity": -325,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 400.0,
+   "swing_equity": 658,
+   "inputs": {
+    "Downside": [
+     200.0
+    ],
+    "Base": [
+     400.0
+    ],
+    "Upside": [
+     600.0
+    ]
+   }
+  },
+  "core27": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1147,
+    "q4fy29": 888,
+    "q4fy30": 2564,
+    "equity": 11794,
+    "equity_by_year": [
+     7313,
+     4429,
+     52
+    ],
+    "equity_to_base_fy27_debt": 11890,
+    "peak_debt_no_equity": 37421,
+    "fy27_debt": 23649,
+    "d_q4fy29": -217.0,
+    "d_equity": 469,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -806,
+    "q4fy29": 1270,
+    "q4fy30": 2987,
+    "equity": 11008,
+    "equity_by_year": [
+     6966,
+     4042,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10927,
+    "peak_debt_no_equity": 35936,
+    "fy27_debt": 23438,
+    "d_q4fy29": 164.6,
+    "d_equity": -316,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 381.6,
+   "swing_equity": 785,
+   "inputs": {
+    "Downside": [
+     0.11
+    ],
+    "Base": [
+     0.15
+    ],
+    "Upside": [
+     0.18
+    ]
+   }
+  },
+  "ord": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1089,
+    "q4fy29": 928,
+    "q4fy30": 2569,
+    "equity": 11666,
+    "equity_by_year": [
+     7256,
+     4379,
+     31
+    ],
+    "equity_to_base_fy27_debt": 11748,
+    "peak_debt_no_equity": 37259,
+    "fy27_debt": 23631,
+    "d_q4fy29": -177.4,
+    "d_equity": 341,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -817,
+    "q4fy29": 1283,
+    "q4fy30": 3040,
+    "equity": 11014,
+    "equity_by_year": [
+     6975,
+     4039,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10921,
+    "peak_debt_no_equity": 35894,
+    "fy27_debt": 23426,
+    "d_q4fy29": 177.4,
+    "d_equity": -311,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 354.8,
+   "swing_equity": 652,
+   "inputs": {
+    "Downside": [
+     800.0
+    ],
+    "Base": [
+     900.0
+    ],
+    "Upside": [
+     1000.0
+    ]
+   }
+  },
+  "clr": {
+   "Downside": {
+    "breakeven": "Q3 FY29",
+    "q4fy28": -1049,
+    "q4fy29": 913,
+    "q4fy30": 2612,
+    "equity": 11540,
+    "equity_by_year": [
+     7152,
+     4389,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11540,
+    "peak_debt_no_equity": 37010,
+    "fy27_debt": 23528,
+    "d_q4fy29": -192.0,
+    "d_equity": 216,
+    "d_breakeven_q": 1
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -889,
+    "q4fy29": 1233,
+    "q4fy30": 2932,
+    "equity": 11180,
+    "equity_by_year": [
+     7092,
+     4089,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11180,
+    "peak_debt_no_equity": 36287,
+    "fy27_debt": 23528,
+    "d_q4fy29": 128.0,
+    "d_equity": -144,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 320.0,
+   "swing_equity": 360,
+   "inputs": {
+    "Downside": [
+     0.4
+    ],
+    "Base": [
+     0.7
+    ],
+    "Upside": [
+     0.9
+    ]
+   }
+  },
+  "mynf": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1018,
+    "q4fy29": 975,
+    "q4fy30": 2674,
+    "equity": 11471,
+    "equity_by_year": [
+     7157,
+     4315,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11471,
+    "peak_debt_no_equity": 36873,
+    "fy27_debt": 23528,
+    "d_q4fy29": -130.5,
+    "d_equity": 147,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -888,
+    "q4fy29": 1236,
+    "q4fy30": 2935,
+    "equity": 11178,
+    "equity_by_year": [
+     7075,
+     4103,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11178,
+    "peak_debt_no_equity": 36280,
+    "fy27_debt": 23528,
+    "d_q4fy29": 130.5,
+    "d_equity": -147,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 261.0,
+   "swing_equity": 294,
+   "inputs": {
+    "Downside": [
+     0.3
+    ],
+    "Base": [
+     0.6
+    ],
+    "Upside": [
+     0.9
+    ]
+   }
+  },
+  "core29": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 983,
+    "q4fy30": 2669,
+    "equity": 11399,
+    "equity_by_year": [
+     7116,
+     4283,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11399,
+    "peak_debt_no_equity": 36789,
+    "fy27_debt": 23528,
+    "d_q4fy29": -122.3,
+    "d_equity": 75,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1228,
+    "q4fy30": 2940,
+    "equity": 11250,
+    "equity_by_year": [
+     7116,
+     4135,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11250,
+    "peak_debt_no_equity": 36364,
+    "fy27_debt": 23528,
+    "d_q4fy29": 122.3,
+    "d_equity": -74,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 244.6,
+   "swing_equity": 149,
+   "inputs": {
+    "Downside": [
+     0.09
+    ],
+    "Base": [
+     0.12
+    ],
+    "Upside": [
+     0.15
+    ]
+   }
+  },
+  "core28": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1061,
+    "q4fy29": 984,
+    "q4fy30": 2670,
+    "equity": 11507,
+    "equity_by_year": [
+     7182,
+     4325,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11507,
+    "peak_debt_no_equity": 36913,
+    "fy27_debt": 23528,
+    "d_q4fy29": -121.3,
+    "d_equity": 182,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -845,
+    "q4fy29": 1226,
+    "q4fy30": 2939,
+    "equity": 11143,
+    "equity_by_year": [
+     7050,
+     4092,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11143,
+    "peak_debt_no_equity": 36240,
+    "fy27_debt": 23528,
+    "d_q4fy29": 121.3,
+    "d_equity": -182,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 242.6,
+   "swing_equity": 364,
+   "inputs": {
+    "Downside": [
+     0.1
+    ],
+    "Base": [
+     0.13
+    ],
+    "Upside": [
+     0.16
+    ]
+   }
+  },
+  "serv": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1012,
+    "q4fy29": 986,
+    "q4fy30": 2685,
+    "equity": 11458,
+    "equity_by_year": [
+     7146,
+     4313,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11458,
+    "peak_debt_no_equity": 36846,
+    "fy27_debt": 23528,
+    "d_q4fy29": -119.1,
+    "d_equity": 134,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -893,
+    "q4fy29": 1224,
+    "q4fy30": 2924,
+    "equity": 11190,
+    "equity_by_year": [
+     7086,
+     4104,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11190,
+    "peak_debt_no_equity": 36306,
+    "fy27_debt": 23528,
+    "d_q4fy29": 119.1,
+    "d_equity": -134,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 238.2,
+   "swing_equity": 268,
+   "inputs": {
+    "Downside": [
+     0.01
+    ],
+    "Base": [
+     0.02
+    ],
+    "Upside": [
+     0.03
+    ]
+   }
+  },
+  "gstabs": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1103,
+    "q4fy29": 955,
+    "q4fy30": 2654,
+    "equity": 11637,
+    "equity_by_year": [
+     7272,
+     4365,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11693,
+    "peak_debt_no_equity": 37156,
+    "fy27_debt": 23591,
+    "d_q4fy29": -150.0,
+    "d_equity": 312,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -878,
+    "q4fy29": 1180,
+    "q4fy30": 2879,
+    "equity": 11168,
+    "equity_by_year": [
+     7038,
+     4130,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11140,
+    "peak_debt_no_equity": 36286,
+    "fy27_debt": 23497,
+    "d_q4fy29": 75.0,
+    "d_equity": -156,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 225.0,
+   "swing_equity": 468,
+   "inputs": {
+    "Downside": [
+     300.0
+    ],
+    "Base": [
+     150.0
+    ],
+    "Upside": [
+     75.0
+    ]
+   }
+  },
+  "sup": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -1038,
+    "q4fy29": 1020,
+    "q4fy30": 2719,
+    "equity": 11463,
+    "equity_by_year": [
+     7169,
+     4294,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11463,
+    "peak_debt_no_equity": 36820,
+    "fy27_debt": 23528,
+    "d_q4fy29": -85.2,
+    "d_equity": 139,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -902,
+    "q4fy29": 1156,
+    "q4fy30": 2856,
+    "equity": 11241,
+    "equity_by_year": [
+     7084,
+     4157,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11241,
+    "peak_debt_no_equity": 36430,
+    "fy27_debt": 23528,
+    "d_q4fy29": 51.2,
+    "d_equity": -83,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 136.4,
+   "swing_equity": 222,
+   "inputs": {
+    "Downside": [
+     0.25
+    ],
+    "Base": [
+     0.5
+    ],
+    "Upside": [
+     0.65
+    ]
+   }
+  },
+  "cust": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -990,
+    "q4fy29": 1031,
+    "q4fy30": 2730,
+    "equity": 11408,
+    "equity_by_year": [
+     7134,
+     4274,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11408,
+    "peak_debt_no_equity": 36745,
+    "fy27_debt": 23528,
+    "d_q4fy29": -74.7,
+    "d_equity": 84,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -923,
+    "q4fy29": 1165,
+    "q4fy30": 2864,
+    "equity": 11257,
+    "equity_by_year": [
+     7101,
+     4156,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11257,
+    "peak_debt_no_equity": 36441,
+    "fy27_debt": 23528,
+    "d_q4fy29": 59.8,
+    "d_equity": -67,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 134.5,
+   "swing_equity": 151,
+   "inputs": {
+    "Downside": [
+     0.5
+    ],
+    "Base": [
+     1.0
+    ],
+    "Upside": [
+     1.4
+    ]
+   }
+  },
+  "servm": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -983,
+    "q4fy29": 1046,
+    "q4fy30": 2745,
+    "equity": 11391,
+    "equity_by_year": [
+     7131,
+     4261,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11391,
+    "peak_debt_no_equity": 36711,
+    "fy27_debt": 23528,
+    "d_q4fy29": -59.6,
+    "d_equity": 67,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -923,
+    "q4fy29": 1165,
+    "q4fy30": 2864,
+    "equity": 11257,
+    "equity_by_year": [
+     7101,
+     4157,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11257,
+    "peak_debt_no_equity": 36441,
+    "fy27_debt": 23528,
+    "d_q4fy29": 59.6,
+    "d_equity": -67,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 119.2,
+   "swing_equity": 134,
+   "inputs": {
+    "Downside": [
+     0.3
+    ],
+    "Base": [
+     0.4
+    ],
+    "Upside": [
+     0.5
+    ]
+   }
+  },
+  "gm": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -972,
+    "q4fy29": 1068,
+    "q4fy30": 2767,
+    "equity": 11366,
+    "equity_by_year": [
+     7125,
+     4241,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11366,
+    "peak_debt_no_equity": 36661,
+    "fy27_debt": 23528,
+    "d_q4fy29": -37.4,
+    "d_equity": 42,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -934,
+    "q4fy29": 1143,
+    "q4fy30": 2842,
+    "equity": 11282,
+    "equity_by_year": [
+     7106,
+     4176,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11282,
+    "peak_debt_no_equity": 36491,
+    "fy27_debt": 23528,
+    "d_q4fy29": 37.4,
+    "d_equity": -42,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 74.8,
+   "swing_equity": 84,
+   "inputs": {
+    "Downside": [
+     0.03
+    ],
+    "Base": [
+     0.04
+    ],
+    "Upside": [
+     0.05
+    ]
+   }
+  },
+  "mshare": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -973,
+    "q4fy29": 1083,
+    "q4fy30": 2780,
+    "equity": 11370,
+    "equity_by_year": [
+     7138,
+     4231,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11385,
+    "peak_debt_no_equity": 36671,
+    "fy27_debt": 23546,
+    "d_q4fy29": -22.0,
+    "d_equity": 45,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -933,
+    "q4fy29": 1127,
+    "q4fy30": 2829,
+    "equity": 11279,
+    "equity_by_year": [
+     7093,
+     4186,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11263,
+    "peak_debt_no_equity": 36481,
+    "fy27_debt": 23511,
+    "d_q4fy29": 22.0,
+    "d_equity": -45,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 44.0,
+   "swing_equity": 90,
+   "inputs": {
+    "Downside": [
+     0.5
+    ],
+    "Base": [
+     0.45
+    ],
+    "Upside": [
+     0.4
+    ]
+   }
+  },
+  "gate": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1086,
+    "q4fy30": 2724,
+    "equity": 11173,
+    "equity_by_year": [
+     7116,
+     4058,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11173,
+    "peak_debt_no_equity": 36304,
+    "fy27_debt": 23528,
+    "d_q4fy29": -19.4,
+    "d_equity": -151,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1125,
+    "q4fy30": 2885,
+    "equity": 11475,
+    "equity_by_year": [
+     7116,
+     4360,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11475,
+    "peak_debt_no_equity": 36848,
+    "fy27_debt": 23528,
+    "d_q4fy29": 19.4,
+    "d_equity": 151,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 38.8,
+   "swing_equity": 302,
+   "inputs": {
+    "Downside": [
+     10.0
+    ],
+    "Base": [
+     30.0
+    ],
+    "Upside": [
+     50.0
+    ]
+   }
+  },
+  "close": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -954,
+    "q4fy29": 1098,
+    "q4fy30": 2790,
+    "equity": 11330,
+    "equity_by_year": [
+     7116,
+     4214,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11330,
+    "peak_debt_no_equity": 36594,
+    "fy27_debt": 23528,
+    "d_q4fy29": -7.4,
+    "d_equity": 5,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -951,
+    "q4fy29": 1116,
+    "q4fy30": 2826,
+    "equity": 11316,
+    "equity_by_year": [
+     7115,
+     4201,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11316,
+    "peak_debt_no_equity": 36550,
+    "fy27_debt": 23528,
+    "d_q4fy29": 11.0,
+    "d_equity": -8,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 18.4,
+   "swing_equity": 13,
+   "inputs": {
+    "Downside": [
+     0.1
+    ],
+    "Base": [
+     0.08
+    ],
+    "Upside": [
+     0.05
+    ]
+   }
+  },
+  "All working capital years": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 15282,
+    "equity_by_year": [
+     8166,
+     5759,
+     1358
+    ],
+    "equity_to_base_fy27_debt": 15682,
+    "peak_debt_no_equity": 41602,
+    "fy27_debt": 24028,
+    "d_q4fy29": 0.0,
+    "d_equity": 3958,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 10224,
+    "equity_by_year": [
+     6566,
+     3659,
+     0
+    ],
+    "equity_to_base_fy27_debt": 9774,
+    "peak_debt_no_equity": 34256,
+    "fy27_debt": 23028,
+    "d_q4fy29": 0.0,
+    "d_equity": -1100,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 5058,
+   "inputs": {
+    "Downside": [
+     3500.0,
+     2000.0,
+     2000.0,
+     2000.0
+    ],
+    "Base": [
+     3000.0,
+     1000.0,
+     500.0,
+     500.0
+    ],
+    "Upside": [
+     2500.0,
+     500.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "ads30": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2565,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36722,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 3044,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36431,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     0.09
+    ],
+    "Base": [
+     0.13
+    ],
+    "Upside": [
+     0.17
+    ]
+   }
+  },
+  "core30": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2667,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36660,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2941,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36493,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     0.08
+    ],
+    "Base": [
+     0.11
+    ],
+    "Upside": [
+     0.14
+    ]
+   }
+  },
+  "ogc": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     0.005
+    ],
+    "Base": [
+     0.01
+    ],
+    "Upside": [
+     0.015
+    ]
+   }
+  },
+  "cont": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     300.0
+    ],
+    "Base": [
+     300.0
+    ],
+    "Upside": [
+     300.0
+    ]
+   }
+  },
+  "sc": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11442,
+    "equity_by_year": [
+     7145,
+     4298,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11703,
+    "peak_debt_no_equity": 37088,
+    "fy27_debt": 23818,
+    "d_q4fy29": 0.0,
+    "d_equity": 118,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11265,
+    "equity_by_year": [
+     7101,
+     4164,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11135,
+    "peak_debt_no_equity": 36320,
+    "fy27_debt": 23383,
+    "d_q4fy29": 0.0,
+    "d_equity": -59,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 177,
+   "inputs": {
+    "Downside": [
+     2.5
+    ],
+    "Base": [
+     2.0
+    ],
+    "Upside": [
+     1.75
+    ]
+   }
+  },
+  "s26": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     400.0
+    ],
+    "Base": [
+     400.0
+    ],
+    "Upside": [
+     400.0
+    ]
+   }
+  },
+  "se26": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     750.0
+    ],
+    "Base": [
+     750.0
+    ],
+    "Upside": [
+     750.0
+    ]
+   }
+  },
+  "o26": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     600.0
+    ],
+    "Base": [
+     600.0
+    ],
+    "Upside": [
+     600.0
+    ]
+   }
+  },
+  "rate": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 12872,
+    "equity_by_year": [
+     7696,
+     4789,
+     388
+    ],
+    "equity_to_base_fy27_debt": 13110,
+    "peak_debt_no_equity": 39315,
+    "fy27_debt": 23844,
+    "d_q4fy29": 0.0,
+    "d_equity": 1548,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 10731,
+    "equity_by_year": [
+     6819,
+     3912,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10581,
+    "peak_debt_no_equity": 35203,
+    "fy27_debt": 23364,
+    "d_q4fy29": 0.0,
+    "d_equity": -594,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 2142,
+   "inputs": {
+    "Downside": [
+     0.123
+    ],
+    "Base": [
+     0.1
+    ],
+    "Upside": [
+     0.088
+    ]
+   }
+  },
+  "wc27": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11424,
+    "equity_by_year": [
+     7166,
+     4259,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11874,
+    "peak_debt_no_equity": 37242,
+    "fy27_debt": 24028,
+    "d_q4fy29": 0.0,
+    "d_equity": 100,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11224,
+    "equity_by_year": [
+     7066,
+     4159,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10774,
+    "peak_debt_no_equity": 35911,
+    "fy27_debt": 23028,
+    "d_q4fy29": 0.0,
+    "d_equity": -100,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 200,
+   "inputs": {
+    "Downside": [
+     3500.0
+    ],
+    "Base": [
+     3000.0
+    ],
+    "Upside": [
+     2500.0
+    ]
+   }
+  },
+  "wc28": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 12324,
+    "equity_by_year": [
+     8116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 12324,
+    "peak_debt_no_equity": 37786,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 1000,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 10824,
+    "equity_by_year": [
+     6616,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10824,
+    "peak_debt_no_equity": 35971,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": -500,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 1500,
+   "inputs": {
+    "Downside": [
+     2000.0
+    ],
+    "Base": [
+     1000.0
+    ],
+    "Upside": [
+     500.0
+    ]
+   }
+  },
+  "wc29": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 12824,
+    "equity_by_year": [
+     7116,
+     5709,
+     0
+    ],
+    "equity_to_base_fy27_debt": 12824,
+    "peak_debt_no_equity": 38226,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 1500,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 10824,
+    "equity_by_year": [
+     7116,
+     3709,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10824,
+    "peak_debt_no_equity": 36026,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": -500,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 2000,
+   "inputs": {
+    "Downside": [
+     2000.0
+    ],
+    "Base": [
+     500.0
+    ],
+    "Upside": [
+     0.0
+    ]
+   }
+  },
+  "wc30": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 12632,
+    "equity_by_year": [
+     7116,
+     4209,
+     1308
+    ],
+    "equity_to_base_fy27_debt": 12632,
+    "peak_debt_no_equity": 38076,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 1308,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36076,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 1308,
+   "inputs": {
+    "Downside": [
+     2000.0
+    ],
+    "Base": [
+     500.0
+    ],
+    "Upside": [
+     0.0
+    ]
+   }
+  },
+  "capex": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 12122,
+    "equity_by_year": [
+     7446,
+     4539,
+     138
+    ],
+    "equity_to_base_fy27_debt": 12362,
+    "peak_debt_no_equity": 37968,
+    "fy27_debt": 23828,
+    "d_q4fy29": 0.0,
+    "d_equity": 798,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 10884,
+    "equity_by_year": [
+     6896,
+     3989,
+     0
+    ],
+    "equity_to_base_fy27_debt": 10704,
+    "peak_debt_no_equity": 35648,
+    "fy27_debt": 23328,
+    "d_q4fy29": 0.0,
+    "d_equity": -440,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 1238,
+   "inputs": {
+    "Downside": [
+     1500.0
+    ],
+    "Base": [
+     1200.0
+    ],
+    "Upside": [
+     1000.0
+    ]
+   }
+  },
+  "esop": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     300.0
+    ],
+    "Base": [
+     300.0
+    ],
+    "Upside": [
+     300.0
+    ]
+   }
+  },
+  "stk": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11364,
+    "equity_by_year": [
+     7136,
+     4229,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11544,
+    "peak_debt_no_equity": 36842,
+    "fy27_debt": 23728,
+    "d_q4fy29": 0.0,
+    "d_equity": 40,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11284,
+    "equity_by_year": [
+     7096,
+     4189,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11104,
+    "peak_debt_no_equity": 36310,
+    "fy27_debt": 23328,
+    "d_q4fy29": 0.0,
+    "d_equity": -40,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 80,
+   "inputs": {
+    "Downside": [
+     100.0
+    ],
+    "Base": [
+     300.0
+    ],
+    "Upside": [
+     500.0
+    ]
+   }
+  },
+  "ekm": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 12452,
+    "equity_by_year": [
+     7116,
+     4209,
+     1127
+    ],
+    "equity_to_base_fy27_debt": 12452,
+    "peak_debt_no_equity": 37895,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 1127,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 35564,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 1127,
+   "inputs": {
+    "Downside": [
+     0.5
+    ],
+    "Base": [
+     1.0
+    ],
+    "Upside": [
+     1.5
+    ]
+   }
+  },
+  "eks": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11792,
+    "equity_by_year": [
+     7116,
+     4209,
+     468
+    ],
+    "equity_to_base_fy27_debt": 11792,
+    "peak_debt_no_equity": 37236,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 468,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 35916,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 468,
+   "inputs": {
+    "Downside": [
+     0.15
+    ],
+    "Base": [
+     0.2
+    ],
+    "Upside": [
+     0.25
+    ]
+   }
+  },
+  "gsth": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 13074,
+    "equity_by_year": [
+     8866,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 13074,
+    "peak_debt_no_equity": 38694,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 1750,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 1750,
+   "inputs": {
+    "Downside": [
+     1.0
+    ],
+    "Base": [
+     0.0
+    ],
+    "Upside": [
+     0.0
+    ]
+   }
+  },
+  "mincash": {
+   "Downside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "Upside": {
+    "breakeven": "Q2 FY29",
+    "q4fy28": -953,
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "equity": 11324,
+    "equity_by_year": [
+     7116,
+     4209,
+     0
+    ],
+    "equity_to_base_fy27_debt": 11324,
+    "peak_debt_no_equity": 36576,
+    "fy27_debt": 23528,
+    "d_q4fy29": 0.0,
+    "d_equity": 0,
+    "d_breakeven_q": 0
+   },
+   "swing_q4fy29": 0.0,
+   "swing_equity": 0,
+   "inputs": {
+    "Downside": [
+     4000.0
+    ],
+    "Base": [
+     4000.0
+    ],
+    "Upside": [
+     4000.0
+    ]
+   }
+  }
+ },
+ "scenarios": {
+  "Ad growth stalls at 5% from FY28": {
+   "breakeven": "Q1 FY30",
+   "q4fy28": -1527,
+   "q4fy29": -18,
+   "q4fy30": 1145,
+   "equity": 13843,
+   "equity_by_year": [
+    7465,
+    5119,
+    1260
+   ],
+   "equity_to_base_fy27_debt": 13843,
+   "peak_debt_no_equity": 39451,
+   "fy27_debt": 23528,
+   "d_q4fy29": -1123.7,
+   "d_equity": 2519,
+   "d_breakeven_q": 3
+  },
+  "Ad growth 5% from FY27 too": {
+   "breakeven": "Q4 FY30",
+   "q4fy28": -2391,
+   "q4fy29": -926,
+   "q4fy30": 192,
+   "equity": 16692,
+   "equity_by_year": [
+    8371,
+    6067,
+    2253
+   ],
+   "equity_to_base_fy27_debt": 17154,
+   "peak_debt_no_equity": 43162,
+   "fy27_debt": 24105,
+   "d_q4fy29": -2031.2,
+   "d_equity": 5368,
+   "d_breakeven_q": 6
+  },
+  "Ad price war: reinvest 60%": {
+   "breakeven": "Q1 FY30",
+   "q4fy28": -1746,
+   "q4fy29": -23,
+   "q4fy30": 1342,
+   "equity": 14222,
+   "equity_by_year": [
+    7809,
+    5240,
+    1174
+   ],
+   "equity_to_base_fy27_debt": 14478,
+   "peak_debt_no_equity": 40234,
+   "fy27_debt": 23848,
+   "d_q4fy29": -1128.2,
+   "d_equity": 2898,
+   "d_breakeven_q": 3
+  },
+  "GST demand 2,000 paid FY28": {
+   "breakeven": "Q2 FY29",
+   "q4fy28": -953,
+   "q4fy29": 1105,
+   "q4fy30": 2804,
+   "equity": 13324,
+   "equity_by_year": [
+    9116,
+    4209,
+    0
+   ],
+   "equity_to_base_fy27_debt": 13324,
+   "peak_debt_no_equity": 38996,
+   "fy27_debt": 23528,
+   "d_q4fy29": 0.0,
+   "d_equity": 2000,
+   "d_breakeven_q": 0
+  },
+  "Minutes orders per store flat": {
+   "breakeven": "Q3 FY29",
+   "q4fy28": -1170,
+   "q4fy29": 589,
+   "q4fy30": 1866,
+   "equity": 12431,
+   "equity_by_year": [
+    7251,
+    4603,
+    577
+   ],
+   "equity_to_base_fy27_debt": 12431,
+   "peak_debt_no_equity": 37942,
+   "fy27_debt": 23528,
+   "d_q4fy29": -516.1,
+   "d_equity": 1106,
+   "d_breakeven_q": 1
+  },
+  "Minutes all stores at metro breakeven (1,300)": {
+   "breakeven": "Q3 FY29",
+   "q4fy28": -1162,
+   "q4fy29": 876,
+   "q4fy30": 2549,
+   "equity": 11873,
+   "equity_by_year": [
+    7354,
+    4446,
+    72
+   ],
+   "equity_to_base_fy27_debt": 12021,
+   "peak_debt_no_equity": 37575,
+   "fy27_debt": 23714,
+   "d_q4fy29": -229.3,
+   "d_equity": 548,
+   "d_breakeven_q": 1
+  },
+  "Working capital 3,556 every year": {
+   "breakeven": "Q2 FY29",
+   "q4fy28": -953,
+   "q4fy29": 1105,
+   "q4fy30": 2804,
+   "equity": 19967,
+   "equity_by_year": [
+    9727,
+    7320,
+    2920
+   ],
+   "equity_to_base_fy27_debt": 20412,
+   "peak_debt_no_equity": 46826,
+   "fy27_debt": 24084,
+   "d_q4fy29": 0.0,
+   "d_equity": 8643,
+   "d_breakeven_q": 0
+  },
+  "Ekart stake sale fails": {
+   "breakeven": "Q2 FY29",
+   "q4fy28": -953,
+   "q4fy29": 1105,
+   "q4fy30": 2804,
+   "equity": 13771,
+   "equity_by_year": [
+    7116,
+    4209,
+    2447
+   ],
+   "equity_to_base_fy27_debt": 13771,
+   "peak_debt_no_equity": 39215,
+   "fy27_debt": 23528,
+   "d_q4fy29": 0.0,
+   "d_equity": 2447,
+   "d_breakeven_q": 0
+  },
+  "Ekart sold at 0.5x": {
+   "breakeven": "Q2 FY29",
+   "q4fy28": -953,
+   "q4fy29": 1105,
+   "q4fy30": 2804,
+   "equity": 12452,
+   "equity_by_year": [
+    7116,
+    4209,
+    1127
+   ],
+   "equity_to_base_fy27_debt": 12452,
+   "peak_debt_no_equity": 37895,
+   "fy27_debt": 23528,
+   "d_q4fy29": 0.0,
+   "d_equity": 1127,
+   "d_breakeven_q": 0
+  },
+  "Cleartrip fix fails": {
+   "breakeven": "Q3 FY29",
+   "q4fy28": -1177,
+   "q4fy29": 657,
+   "q4fy30": 2356,
+   "equity": 12084,
+   "equity_by_year": [
+    7200,
+    4629,
+    256
+   ],
+   "equity_to_base_fy27_debt": 12084,
+   "peak_debt_no_equity": 37588,
+   "fy27_debt": 23528,
+   "d_q4fy29": -448.0,
+   "d_equity": 760,
+   "d_breakeven_q": 1
+  },
+  "Interest rate +300bp": {
+   "breakeven": "Q2 FY29",
+   "q4fy28": -953,
+   "q4fy29": 1105,
+   "q4fy30": 2804,
+   "equity": 13410,
+   "equity_by_year": [
+    7875,
+    4968,
+    567
+   ],
+   "equity_to_base_fy27_debt": 13715,
+   "peak_debt_no_equity": 40177,
+   "fy27_debt": 23940,
+   "d_q4fy29": 0.0,
+   "d_equity": 2086,
+   "d_breakeven_q": 0
+  },
+  "Recession FY28-30": {
+   "breakeven": "Q1 FY30",
+   "q4fy28": -1541,
+   "q4fy29": -183,
+   "q4fy30": 719,
+   "equity": 14282,
+   "equity_by_year": [
+    7473,
+    5224,
+    1585
+   ],
+   "equity_to_base_fy27_debt": 14282,
+   "peak_debt_no_equity": 39902,
+   "fy27_debt": 23528,
+   "d_q4fy29": -1288.0,
+   "d_equity": 2957,
+   "d_breakeven_q": 3
+  },
+  "Seller revolt: core growth zero FY28": {
+   "breakeven": "Q3 FY29",
+   "q4fy28": -1422,
+   "q4fy29": 580,
+   "q4fy30": 2221,
+   "equity": 12486,
+   "equity_by_year": [
+    7404,
+    4712,
+    369
+   ],
+   "equity_to_base_fy27_debt": 12486,
+   "peak_debt_no_equity": 38041,
+   "fy27_debt": 23528,
+   "d_q4fy29": -525.4,
+   "d_equity": 1162,
+   "d_breakeven_q": 1
+  },
+  "Severe A: recession + ad price war + working capital 3,556": {
+   "breakeven": "After FY30",
+   "q4fy28": -2183,
+   "q4fy29": -970,
+   "q4fy30": -180,
+   "equity": 25371,
+   "equity_by_year": [
+    10686,
+    9100,
+    5585
+   ],
+   "equity_to_base_fy27_debt": 26071,
+   "peak_debt_no_equity": 52929,
+   "fy27_debt": 24404,
+   "d_q4fy29": -2075.6,
+   "d_equity": 14046,
+   "d_breakeven_q": 7
+  },
+  "Severe B: ads 5% from FY28 + GST 2,000 + Ekart sale fails + rate +300bp + Minutes flat": {
+   "breakeven": "Q3 FY30",
+   "q4fy28": -1744,
+   "q4fy29": -534,
+   "q4fy30": 207,
+   "equity": 22059,
+   "equity_by_year": [
+    10359,
+    6272,
+    5427
+   ],
+   "equity_to_base_fy27_debt": 22363,
+   "peak_debt_no_equity": 49682,
+   "fy27_debt": 23940,
+   "d_q4fy29": -1639.7,
+   "d_equity": 10734,
+   "d_breakeven_q": 5
+  }
+ },
+ "first_tranche_delayed_one_year": {
+  "fy29": 12036,
+  "fy30": -192,
+  "total": 11844,
+  "debt_fy28": 30644,
+  "extra_vs_base": 520,
+  "breakeven": "Q2 FY29",
+  "q4fy29": 1105,
+  "peak_debt_no_equity": 36576
+ },
+ "interest_on_average_fy27_debt_adds": 491,
+ "reverse": {
+  "Ad growth shift FY28-30 (points)": {
+   "base": 0,
+   "range": [
+    -40,
+    40
+   ],
+   "later_than_Q2FY29": [
+    -2.4679999999999964
+   ],
+   "past_Q4FY29": [
+    -11.291999999999998
+   ],
+   "past_Q4FY30": [
+    -18.826
+   ],
+   "equity_over_15000": [
+    -16.586
+   ],
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    -16.586
+   ],
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    -1.0679999999999978
+   ],
+   "FY30_gate_fails": [
+    -7.719999999999999
+   ]
+  },
+  "Ad growth shift FY27-30 (points)": {
+   "base": 0,
+   "range": [
+    -40,
+    40
+   ],
+   "later_than_Q2FY29": [
+    -1.3200000000000003
+   ],
+   "past_Q4FY29": [
+    -6.957999999999998
+   ],
+   "past_Q4FY30": [
+    -13.5
+   ],
+   "equity_over_15000": [
+    -9.280000000000001
+   ],
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    -8.661999999999999
+   ],
+   "strict_equity_over_23500": [
+    -35.278
+   ],
+   "FY29_gate_fails": [
+    -0.46000000000000085
+   ],
+   "FY30_gate_fails": [
+    -4.473999999999997
+   ]
+  },
+  "Core growth shift FY28-30 (points)": {
+   "base": 0,
+   "range": [
+    -40,
+    40
+   ],
+   "later_than_Q2FY29": [
+    -3.0820000000000007
+   ],
+   "past_Q4FY29": [
+    -14.553999999999998
+   ],
+   "past_Q4FY30": [
+    -26.375999999999998
+   ],
+   "equity_over_15000": [
+    -21.636
+   ],
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    -21.636
+   ],
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    -1.3079999999999998
+   ],
+   "FY30_gate_fails": [
+    -9.783999999999999
+   ]
+  },
+  "Ad flow-through": {
+   "base": 0.5,
+   "range": [
+    0,
+    1
+   ],
+   "later_than_Q2FY29": [
+    0.460525
+   ],
+   "past_Q4FY29": [
+    0.29005000000000003
+   ],
+   "past_Q4FY30": [
+    0.08895
+   ],
+   "equity_over_15000": [
+    0.23175
+   ],
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    0.25222500000000003
+   ],
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    0.48725
+   ],
+   "FY30_gate_fails": [
+    0.365425
+   ]
+  },
+  "Ad reinvestment": {
+   "base": 0.3,
+   "range": [
+    0,
+    1
+   ],
+   "later_than_Q2FY29": [
+    0.35525
+   ],
+   "past_Q4FY29": [
+    0.5939
+   ],
+   "past_Q4FY30": [
+    0.875475
+   ],
+   "equity_over_15000": [
+    0.67555
+   ],
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    0.646875
+   ],
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    0.31785
+   ],
+   "FY30_gate_fails": [
+    0.4884
+   ]
+  },
+  "Core incremental margin": {
+   "base": 0.1,
+   "range": [
+    -0.1,
+    0.3
+   ],
+   "later_than_Q2FY29": [
+    0.08685000000000001
+   ],
+   "past_Q4FY29": [
+    0.030460000000000015
+   ],
+   "past_Q4FY30": [
+    -0.03407
+   ],
+   "equity_over_15000": [
+    0.011200000000000002
+   ],
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    0.017960000000000004
+   ],
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    0.09571000000000002
+   ],
+   "FY30_gate_fails": [
+    0.05532000000000001
+   ]
+  },
+  "Commission lost to fashion": {
+   "base": 0.2,
+   "range": [
+    0,
+    1
+   ],
+   "later_than_Q2FY29": [
+    0.22617500000000001
+   ],
+   "past_Q4FY29": [
+    0.3645
+   ],
+   "past_Q4FY30": [
+    0.6174000000000001
+   ],
+   "equity_over_15000": [
+    0.3785
+   ],
+   "equity_over_23500": [
+    0.770775
+   ],
+   "strict_equity_over_15000": [
+    0.35050000000000003
+   ],
+   "strict_equity_over_23500": [
+    0.6812250000000001
+   ],
+   "FY29_gate_fails": [
+    0.20702500000000001
+   ],
+   "FY30_gate_fails": [
+    0.2972
+   ]
+  },
+  "Cost inflation per year": {
+   "base": 250.0,
+   "range": [
+    0,
+    2500
+   ],
+   "later_than_Q2FY29": [
+    320.375
+   ],
+   "past_Q4FY29": [
+    618.4375
+   ],
+   "past_Q4FY30": [
+    951.125
+   ],
+   "equity_over_15000": [
+    729.75
+   ],
+   "equity_over_23500": [
+    1784.0
+   ],
+   "strict_equity_over_15000": [
+    701.6875
+   ],
+   "strict_equity_over_23500": [
+    1694.4375
+   ],
+   "FY29_gate_fails": [
+    273.625
+   ],
+   "FY30_gate_fails": [
+    487.5
+   ]
+  },
+  "Seller services take-up": {
+   "base": 0.02,
+   "range": [
+    0,
+    0.1
+   ],
+   "later_than_Q2FY29": [
+    0.0022875
+   ],
+   "past_Q4FY29": "not reached in range",
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": "not reached in range",
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": "not reached in range",
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    0.012085
+   ],
+   "FY30_gate_fails": "not reached in range"
+  },
+  "Freight productivity p.a.": {
+   "base": 0.03,
+   "range": [
+    -0.1,
+    0.2
+   ],
+   "later_than_Q2FY29": [
+    0.017090000000000008
+   ],
+   "past_Q4FY29": [
+    -0.030122499999999997
+   ],
+   "past_Q4FY30": [
+    -0.0678925
+   ],
+   "equity_over_15000": [
+    -0.0551425
+   ],
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    -0.0551425
+   ],
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    0.024867500000000015
+   ],
+   "FY30_gate_fails": [
+    -0.010899999999999993
+   ]
+  },
+  "Overhead savings": {
+   "base": 400.0,
+   "range": [
+    -3000,
+    3000
+   ],
+   "later_than_Q2FY29": [
+    224.0999999999999
+   ],
+   "past_Q4FY29": [
+    -705.3000000000002
+   ],
+   "past_Q4FY30": [
+    -2404.5
+   ],
+   "equity_over_15000": [
+    -1073.4
+   ],
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    -1073.4
+   ],
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    352.7999999999997
+   ],
+   "FY30_gate_fails": [
+    -253.20000000000027
+   ]
+  },
+  "Minutes contribution per order": {
+   "base": 25.0,
+   "range": [
+    0,
+    100
+   ],
+   "later_than_Q2FY29": [
+    12.8725
+   ],
+   "past_Q4FY29": "not reached in range",
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": "not reached in range",
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": "not reached in range",
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    19.915
+   ],
+   "FY30_gate_fails": "not reached in range"
+  },
+  "Minutes orders per store FY27": {
+   "base": 900.0,
+   "range": [
+    200,
+    1500
+   ],
+   "later_than_Q2FY29": [
+    785.585
+   ],
+   "past_Q4FY29": [
+    277.09000000000003
+   ],
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": "not reached in range",
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": [
+    271.565
+   ],
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    865.3075
+   ],
+   "FY30_gate_fails": [
+    504.59000000000003
+   ]
+  },
+  "Minutes order growth per quarter": {
+   "base": 0.05,
+   "range": [
+    -0.1,
+    0.15
+   ],
+   "later_than_Q2FY29": [
+    0.026475
+   ],
+   "past_Q4FY29": [
+    -0.0937625
+   ],
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": "not reached in range",
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": "not reached in range",
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    0.039731249999999996
+   ],
+   "FY30_gate_fails": [
+    -0.033299999999999996
+   ]
+  },
+  "Minutes overhead": {
+   "base": 1200.0,
+   "range": [
+    0,
+    6000
+   ],
+   "later_than_Q2FY29": [
+    1375.95
+   ],
+   "past_Q4FY29": [
+    2305.35
+   ],
+   "past_Q4FY30": [
+    4004.3999999999996
+   ],
+   "equity_over_15000": [
+    2372.1
+   ],
+   "equity_over_23500": [
+    4947.75
+   ],
+   "strict_equity_over_15000": [
+    2143.35
+   ],
+   "strict_equity_over_23500": [
+    4216.5
+   ],
+   "FY29_gate_fails": [
+    1247.25
+   ],
+   "FY30_gate_fails": [
+    1853.1
+   ]
+  },
+  "Minutes metro share": {
+   "base": 0.45,
+   "range": [
+    0,
+    1
+   ],
+   "later_than_Q2FY29": [
+    0.87655
+   ],
+   "past_Q4FY29": "not reached in range",
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": "not reached in range",
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": "not reached in range",
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": [
+    0.5687
+   ],
+   "FY30_gate_fails": "not reached in range"
+  },
+  "Interest rate": {
+   "base": 0.1,
+   "range": [
+    0,
+    0.6
+   ],
+   "later_than_Q2FY29": "not reached in range",
+   "past_Q4FY29": "not reached in range",
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": [
+    0.15039
+   ],
+   "equity_over_23500": [
+    0.252735
+   ],
+   "strict_equity_over_15000": [
+    0.14484
+   ],
+   "strict_equity_over_23500": [
+    0.24118499999999998
+   ],
+   "FY29_gate_fails": "not reached in range",
+   "FY30_gate_fails": "not reached in range"
+  },
+  "Working capital added per year FY28-30": {
+   "base": 0,
+   "range": [
+    -3000,
+    12000
+   ],
+   "later_than_Q2FY29": "not reached in range",
+   "past_Q4FY29": "not reached in range",
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": [
+    1289.25
+   ],
+   "equity_over_23500": [
+    4122.75
+   ],
+   "strict_equity_over_15000": [
+    1289.25
+   ],
+   "strict_equity_over_23500": [
+    4122.75
+   ],
+   "FY29_gate_fails": "not reached in range",
+   "FY30_gate_fails": "not reached in range"
+  },
+  "Capex p.a. FY27-30": {
+   "base": 1200.0,
+   "range": [
+    0,
+    9000
+   ],
+   "later_than_Q2FY29": "not reached in range",
+   "past_Q4FY29": "not reached in range",
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": [
+    2372.175
+   ],
+   "equity_over_23500": [
+    4947.75
+   ],
+   "strict_equity_over_15000": [
+    2143.35
+   ],
+   "strict_equity_over_23500": [
+    4216.5
+   ],
+   "FY29_gate_fails": "not reached in range",
+   "FY30_gate_fails": "not reached in range"
+  },
+  "Ekart multiple": {
+   "base": 1.0,
+   "range": [
+    0,
+    5
+   ],
+   "later_than_Q2FY29": "not reached in range",
+   "past_Q4FY29": "not reached in range",
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": "not reached in range",
+   "equity_over_23500": "not reached in range",
+   "strict_equity_over_15000": "not reached in range",
+   "strict_equity_over_23500": "not reached in range",
+   "FY29_gate_fails": "not reached in range",
+   "FY30_gate_fails": "not reached in range"
+  },
+  "GST paid FY28 (crore)": {
+   "base": 0,
+   "range": [
+    0,
+    20000
+   ],
+   "later_than_Q2FY29": "not reached in range",
+   "past_Q4FY29": "not reached in range",
+   "past_Q4FY30": "not reached in range",
+   "equity_over_15000": [
+    3676.0
+   ],
+   "equity_over_23500": [
+    12176.0
+   ],
+   "strict_equity_over_15000": [
+    3676.0
+   ],
+   "strict_equity_over_23500": [
+    12176.0
+   ],
+   "FY29_gate_fails": "not reached in range",
+   "FY30_gate_fails": "not reached in range"
+  }
+ },
+ "grid": {
+  "shift_points_FY28_30": [
+   -15,
+   -13,
+   -10,
+   -8,
+   -5,
+   -3,
+   0,
+   3,
+   5
+  ],
+  "flow_through": [
+   0.3,
+   0.4,
+   0.45,
+   0.5,
+   0.6,
+   0.7
+  ],
+  "q4fy29": [
+   [
+    -814,
+    -705,
+    -538,
+    -425,
+    -250,
+    -131,
+    52,
+    240,
+    368
+   ],
+   [
+    -576,
+    -431,
+    -209,
+    -57,
+    176,
+    335,
+    579,
+    829,
+    999
+   ],
+   [
+    -457,
+    -294,
+    -44,
+    127,
+    389,
+    568,
+    842,
+    1123,
+    1315
+   ],
+   [
+    -339,
+    -158,
+    121,
+    311,
+    602,
+    801,
+    1105,
+    1418,
+    1631
+   ],
+   [
+    -101,
+    116,
+    450,
+    678,
+    1028,
+    1266,
+    1632,
+    2007,
+    2262
+   ],
+   [
+    137,
+    390,
+    780,
+    1046,
+    1454,
+    1732,
+    2158,
+    2596,
+    2894
+   ]
+  ],
+  "breakeven": [
+   [
+    "Q4 FY30",
+    "Q4 FY30",
+    "Q3 FY30",
+    "Q2 FY30",
+    "Q1 FY30",
+    "Q1 FY30",
+    "Q4 FY29",
+    "Q4 FY29",
+    "Q4 FY29"
+   ],
+   [
+    "Q3 FY30",
+    "Q2 FY30",
+    "Q1 FY30",
+    "Q1 FY30",
+    "Q4 FY29",
+    "Q4 FY29",
+    "Q3 FY29",
+    "Q3 FY29",
+    "Q2 FY29"
+   ],
+   [
+    "Q3 FY30",
+    "Q2 FY30",
+    "Q1 FY30",
+    "Q4 FY29",
+    "Q3 FY29",
+    "Q3 FY29",
+    "Q3 FY29",
+    "Q2 FY29",
+    "Q2 FY29"
+   ],
+   [
+    "Q2 FY30",
+    "Q1 FY30",
+    "Q4 FY29",
+    "Q4 FY29",
+    "Q3 FY29",
+    "Q3 FY29",
+    "Q2 FY29",
+    "Q2 FY29",
+    "Q2 FY29"
+   ],
+   [
+    "Q1 FY30",
+    "Q4 FY29",
+    "Q3 FY29",
+    "Q3 FY29",
+    "Q2 FY29",
+    "Q2 FY29",
+    "Q1 FY29",
+    "Q1 FY29",
+    "Q1 FY29"
+   ],
+   [
+    "Q4 FY29",
+    "Q3 FY29",
+    "Q2 FY29",
+    "Q2 FY29",
+    "Q1 FY29",
+    "Q1 FY29",
+    "Q1 FY29",
+    "Q1 FY29",
+    "Q4 FY28"
+   ]
+  ],
+  "equity": [
+   [
+    16132,
+    15869,
+    15463,
+    15185,
+    14758,
+    14466,
+    14016,
+    13553,
+    13236
+   ],
+   [
+    15395,
+    15044,
+    14503,
+    14133,
+    13564,
+    13174,
+    12574,
+    11956,
+    11700
+   ],
+   [
+    15027,
+    14632,
+    14024,
+    13607,
+    12966,
+    12528,
+    11853,
+    11438,
+    11244
+   ],
+   [
+    14659,
+    14220,
+    13544,
+    13081,
+    12369,
+    11882,
+    11324,
+    11004,
+    10788
+   ],
+   [
+    13922,
+    13396,
+    12585,
+    12029,
+    11175,
+    10900,
+    10520,
+    10135,
+    9877
+   ],
+   [
+    13186,
+    12571,
+    11625,
+    10977,
+    10451,
+    10159,
+    9715,
+    9267,
+    8965
+   ]
+  ]
+ },
+ "slippage": {
+  "0Q, expansion 300 a quarter while waiting": {
+   "breakeven": "Q2 FY29",
+   "q4fy28": -953,
+   "q4fy29": 1105,
+   "q4fy30": 2804,
+   "equity": 11324,
+   "peak_debt_no_equity": 36576,
+   "FY29_gate": true,
+   "FY30_gate": true
+  },
+  "0Q, about 100 a quarter while waiting": {
+   "breakeven": "Q2 FY29",
+   "q4fy28": -953,
+   "q4fy29": 1105,
+   "q4fy30": 2804,
+   "equity": 11324,
+   "peak_debt_no_equity": 36576,
+   "FY29_gate": true,
+   "FY30_gate": true
+  },
+  "1Q, expansion 300 a quarter while waiting": {
+   "breakeven": "Q3 FY29",
+   "q4fy28": -1389,
+   "q4fy29": 1008,
+   "q4fy30": 2789,
+   "equity": 12450,
+   "peak_debt_no_equity": 37957,
+   "FY29_gate": true,
+   "FY30_gate": true
+  },
+  "1Q, about 100 a quarter while waiting": {
+   "breakeven": "Q3 FY29",
+   "q4fy28": -1394,
+   "q4fy29": 962,
+   "q4fy30": 2693,
+   "equity": 12075,
+   "peak_debt_no_equity": 37576,
+   "FY29_gate": true,
+   "FY30_gate": true
+  },
+  "2Q, expansion 300 a quarter while waiting": {
+   "breakeven": "Q3 FY29",
+   "q4fy28": -1847,
+   "q4fy29": 847,
+   "q4fy30": 2748,
+   "equity": 13568,
+   "peak_debt_no_equity": 39351,
+   "FY29_gate": false,
+   "FY30_gate": true
+  },
+  "2Q, about 100 a quarter while waiting": {
+   "breakeven": "Q3 FY29",
+   "q4fy28": -1842,
+   "q4fy29": 772,
+   "q4fy30": 2577,
+   "equity": 12838,
+   "peak_debt_no_equity": 38545,
+   "FY29_gate": false,
+   "FY30_gate": true
+  },
+  "4Q, expansion 300 a quarter while waiting": {
+   "breakeven": "Q4 FY29",
+   "q4fy28": -2546,
+   "q4fy29": 242,
+   "q4fy30": 2592,
+   "equity": 18523,
+   "peak_debt_no_equity": 44769,
+   "FY29_gate": false,
+   "FY30_gate": false
+  },
+  "4Q, about 100 a quarter while waiting": {
+   "breakeven": "Q4 FY29",
+   "q4fy28": -2491,
+   "q4fy29": 159,
+   "q4fy30": 2332,
+   "equity": 17106,
+   "peak_debt_no_equity": 43011,
+   "FY29_gate": false,
+   "FY30_gate": false
+  }
+ },
+ "gating": {
+  "base": {
+   "ebitda_gain": 1229,
+   "setup_saved": 1920,
+   "total": 3149,
+   "q4fy30_runrate_gain": 798
+  },
+  "equal_growth": {
+   "0%": {
+    "ebitda_gain": 338,
+    "setup_saved": 1920,
+    "total": 2258,
+    "q4fy30_runrate_gain": 121
+   },
+   "1%": {
+    "ebitda_gain": 153,
+    "setup_saved": 1920,
+    "total": 2073,
+    "q4fy30_runrate_gain": 9
+   },
+   "2%": {
+    "ebitda_gain": -46,
+    "setup_saved": 1920,
+    "total": 1874,
+    "q4fy30_runrate_gain": -115
+   },
+   "3%": {
+    "ebitda_gain": -261,
+    "setup_saved": 1920,
+    "total": 1659,
+    "q4fy30_runrate_gain": -254
+   },
+   "4%": {
+    "ebitda_gain": -492,
+    "setup_saved": 1920,
+    "total": 1428,
+    "q4fy30_runrate_gain": -408
+   },
+   "5%": {
+    "ebitda_gain": -741,
+    "setup_saved": 1920,
+    "total": 1179,
+    "q4fy30_runrate_gain": -579
+   },
+   "6%": {
+    "ebitda_gain": -1010,
+    "setup_saved": 1920,
+    "total": 910,
+    "q4fy30_runrate_gain": -770
+   },
+   "8%": {
+    "ebitda_gain": -1611,
+    "setup_saved": 1920,
+    "total": 309,
+    "q4fy30_runrate_gain": -1215
+   }
+  },
+  "gated_5pct_expansion_growth": {
+   "0%": {
+    "ebitda_gain": 1636,
+    "setup_saved": 1920,
+    "total": 3556,
+    "q4fy30_runrate_gain": 1059
+   },
+   "1%": {
+    "ebitda_gain": 1229,
+    "setup_saved": 1920,
+    "total": 3149,
+    "q4fy30_runrate_gain": 798
+   },
+   "2%": {
+    "ebitda_gain": 790,
+    "setup_saved": 1920,
+    "total": 2710,
+    "q4fy30_runrate_gain": 507
+   },
+   "3%": {
+    "ebitda_gain": 317,
+    "setup_saved": 1920,
+    "total": 2237,
+    "q4fy30_runrate_gain": 182
+   },
+   "4%": {
+    "ebitda_gain": -192,
+    "setup_saved": 1920,
+    "total": 1728,
+    "q4fy30_runrate_gain": -178
+   },
+   "5%": {
+    "ebitda_gain": -741,
+    "setup_saved": 1920,
+    "total": 1179,
+    "q4fy30_runrate_gain": -579
+   }
+  },
+  "flip": {
+   "equal growth where gating stops winning (EBITDA only, total, Q4FY30 run-rate)": [
+    [
+     0.0177
+    ],
+    [
+     0.0892
+    ],
+    [
+     0.0108
+    ]
+   ],
+   "expansion growth, gated at 5% (EBITDA only, total, Q4FY30 run-rate)": [
+    [
+     0.0363
+    ],
+    [
+     0.0692
+    ],
+    [
+     0.0352
+    ]
+   ]
+  },
+  "flip_by_contribution_per_order": {
+   "15": {
+    "equal_growth_total": [],
+    "expansion_growth_total": [
+     0.0874
+    ]
+   },
+   "25": {
+    "equal_growth_total": [
+     0.0892
+    ],
+    "expansion_growth_total": [
+     0.0692
+    ]
+   },
+   "35": {
+    "equal_growth_total": [
+     0.0724
+    ],
+    "expansion_growth_total": [
+     0.0606
+    ]
+   },
+   "40": {
+    "equal_growth_total": [
+     0.0666
+    ],
+    "expansion_growth_total": [
+     0.0578
+    ]
+   }
+  },
+  "share_of_space_gating_wins": {
+   "model ranges (gated 3-8%, expansion 0.5-1.5%)": {
+    "ebitda": 1.0,
+    "total": 1.0,
+    "q4fy30_runrate": 1.0,
+    "median_total": 3509,
+    "p5_total": 2513,
+    "p95_total": 4972
+   },
+   "equal growth 0-8%": {
+    "ebitda": 0.224,
+    "total": 0.96,
+    "q4fy30_runrate": 0.136,
+    "median_total": 1521,
+    "p5_total": 98,
+    "p95_total": 2550
+   },
+   "expansion growth is a random share (0-100%) of gated growth": {
+    "ebitda": 0.803,
+    "total": 0.998,
+    "q4fy30_runrate": 0.771,
+    "median_total": 2516,
+    "p5_total": 1299,
+    "p95_total": 4125
+   },
+   "independent 0-8% each": {
+    "ebitda": 0.388,
+    "total": 0.809,
+    "q4fy30_runrate": 0.367,
+    "median_total": 1573,
+    "p5_total": -1465,
+    "p95_total": 3992
+   }
+  },
+  "vs middle path 100 a quarter, ogc 1%": {
+   "FY28 only": {
+    "ebitda_gain": 1131,
+    "setup_saved": 320,
+    "total": 1451,
+    "q4fy30_runrate_gain": 791
+   },
+   "FY28-FY30": {
+    "ebitda_gain": 1154,
+    "setup_saved": 1920,
+    "total": 3074,
+    "q4fy30_runrate_gain": 797
+   }
+  },
+  "vs middle path 100 a quarter, growth interpolated 3.7%": {
+   "FY28 only": {
+    "ebitda_gain": 270,
+    "setup_saved": 320,
+    "total": 590,
+    "q4fy30_runrate_gain": 209
+   },
+   "FY28-FY30": {
+    "ebitda_gain": 81,
+    "setup_saved": 1920,
+    "total": 2001,
+    "q4fy30_runrate_gain": -37
+   }
+  },
+  "vs middle path 100 a quarter, same 5% as gated": {
+   "FY28 only": {
+    "ebitda_gain": -230,
+    "setup_saved": 320,
+    "total": 90,
+    "q4fy30_runrate_gain": -151
+   },
+   "FY28-FY30": {
+    "ebitda_gain": -544,
+    "setup_saved": 1920,
+    "total": 1376,
+    "q4fy30_runrate_gain": -553
+   }
+  },
+  "flip_vs_middle_path_growth_total": {
+   "FY28 only": [
+    0.0523
+   ],
+   "FY28-30": [
+    0.0752
+   ]
+  },
+  "cohort_test": {
+   "new store opens at 40%, 0% cannibalised": {
+    "implied_average_growth_per_quarter": 0.05,
+    "ebitda_gain_from_gating": -135,
+    "total_gain": 1785,
+    "q4fy30_runrate_gain": -579
+   },
+   "new store opens at 40%, 30% cannibalised": {
+    "implied_average_growth_per_quarter": 0.0367,
+    "ebitda_gain_from_gating": 773,
+    "total_gain": 2693,
+    "q4fy30_runrate_gain": -53
+   },
+   "new store opens at 40%, 60% cannibalised": {
+    "implied_average_growth_per_quarter": 0.0211,
+    "ebitda_gain_from_gating": 1681,
+    "total_gain": 3601,
+    "q4fy30_runrate_gain": 473
+   },
+   "new store opens at 40%, 90% cannibalised": {
+    "implied_average_growth_per_quarter": 0.0024,
+    "ebitda_gain_from_gating": 2589,
+    "total_gain": 4509,
+    "q4fy30_runrate_gain": 999
+   },
+   "new store opens at 60%, 0% cannibalised": {
+    "implied_average_growth_per_quarter": 0.05,
+    "ebitda_gain_from_gating": -337,
+    "total_gain": 1583,
+    "q4fy30_runrate_gain": -579
+   },
+   "new store opens at 60%, 30% cannibalised": {
+    "implied_average_growth_per_quarter": 0.0367,
+    "ebitda_gain_from_gating": 632,
+    "total_gain": 2552,
+    "q4fy30_runrate_gain": -53
+   },
+   "new store opens at 60%, 60% cannibalised": {
+    "implied_average_growth_per_quarter": 0.0211,
+    "ebitda_gain_from_gating": 1600,
+    "total_gain": 3520,
+    "q4fy30_runrate_gain": 473
+   },
+   "new store opens at 60%, 90% cannibalised": {
+    "implied_average_growth_per_quarter": 0.0024,
+    "ebitda_gain_from_gating": 2569,
+    "total_gain": 4489,
+    "q4fy30_runrate_gain": 999
+   }
+  },
+  "cpo_effect_on_plan_q4fy29": {
+   "15": 897,
+   "25": 1105,
+   "35": 1314,
+   "40": 1418
+  }
+ },
+ "tranches": {
+  "Ad growth stalls at 5% from FY28": {
+   "q4fy28": -1527,
+   "FY29_gate_on_time": false,
+   "FY29_gate_first_met": "Q1 FY29",
+   "FY30_gate_on_time": false,
+   "FY30_gate_first_met": "Q2 FY30",
+   "cash_released": 11324,
+   "fy30_debt_gated": 26633,
+   "fy30_debt_all_deck_tranches_paid": 26212,
+   "fy30_interest_gated": 2903,
+   "true_need": 13843,
+   "equity_need_by_year": [
+    7465,
+    5119,
+    1260
+   ],
+   "fy30_ebitda_before_options": 694
+  },
+  "Ad growth 5% from FY27 too": {
+   "q4fy28": -2391,
+   "FY29_gate_on_time": false,
+   "FY29_gate_first_met": "Q3 FY29",
+   "FY30_gate_on_time": false,
+   "FY30_gate_first_met": "After FY30",
+   "cash_released": 11324,
+   "fy30_debt_gated": 30344,
+   "fy30_debt_all_deck_tranches_paid": 29923,
+   "fy30_interest_gated": 3155,
+   "true_need": 16692,
+   "equity_need_by_year": [
+    8371,
+    6067,
+    2253
+   ],
+   "fy30_ebitda_before_options": -242
+  },
+  "Ad price war: reinvest 60%": {
+   "q4fy28": -1746,
+   "FY29_gate_on_time": false,
+   "FY29_gate_first_met": "Q1 FY29",
+   "FY30_gate_on_time": false,
+   "FY30_gate_first_met": "Q2 FY30",
+   "cash_released": 11324,
+   "fy30_debt_gated": 27415,
+   "fy30_debt_all_deck_tranches_paid": 26994,
+   "fy30_interest_gated": 2985,
+   "true_need": 14222,
+   "equity_need_by_year": [
+    7809,
+    5240,
+    1174
+   ],
+   "fy30_ebitda_before_options": 812
+  },
+  "GST demand 2,000 paid FY28": {
+   "q4fy28": -953,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q3 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 25757,
+   "fy30_debt_all_deck_tranches_paid": 25757,
+   "fy30_interest_gated": 2573,
+   "true_need": 13324,
+   "equity_need_by_year": [
+    9116,
+    4209,
+    0
+   ],
+   "fy30_ebitda_before_options": 2146
+  },
+  "Minutes orders per store flat": {
+   "q4fy28": -1170,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q4 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 24703,
+   "fy30_debt_all_deck_tranches_paid": 24703,
+   "fy30_interest_gated": 2407,
+   "true_need": 12431,
+   "equity_need_by_year": [
+    7251,
+    4603,
+    577
+   ],
+   "fy30_ebitda_before_options": 1377
+  },
+  "Minutes all stores at metro breakeven (1,300)": {
+   "q4fy28": -1162,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q4 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 24336,
+   "fy30_debt_all_deck_tranches_paid": 24336,
+   "fy30_interest_gated": 2421,
+   "true_need": 11873,
+   "equity_need_by_year": [
+    7354,
+    4446,
+    72
+   ],
+   "fy30_ebitda_before_options": 1900
+  },
+  "Working capital 3,556 every year": {
+   "q4fy28": -953,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q3 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 33587,
+   "fy30_debt_all_deck_tranches_paid": 33587,
+   "fy30_interest_gated": 3007,
+   "true_need": 19967,
+   "equity_need_by_year": [
+    9727,
+    7320,
+    2920
+   ],
+   "fy30_ebitda_before_options": 2146
+  },
+  "Ekart stake sale fails": {
+   "q4fy28": -953,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q3 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 25975,
+   "fy30_debt_all_deck_tranches_paid": 25975,
+   "fy30_interest_gated": 2353,
+   "true_need": 13771,
+   "equity_need_by_year": [
+    7116,
+    4209,
+    2447
+   ],
+   "fy30_ebitda_before_options": 2146
+  },
+  "Ekart sold at 0.5x": {
+   "q4fy28": -953,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q3 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 24656,
+   "fy30_debt_all_deck_tranches_paid": 24656,
+   "fy30_interest_gated": 2353,
+   "true_need": 12452,
+   "equity_need_by_year": [
+    7116,
+    4209,
+    1127
+   ],
+   "fy30_ebitda_before_options": 2146
+  },
+  "Cleartrip fix fails": {
+   "q4fy28": -1177,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q4 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 24348,
+   "fy30_debt_all_deck_tranches_paid": 24348,
+   "fy30_interest_gated": 2404,
+   "true_need": 12084,
+   "equity_need_by_year": [
+    7200,
+    4629,
+    256
+   ],
+   "fy30_ebitda_before_options": 1698
+  },
+  "Interest rate +300bp": {
+   "q4fy28": -953,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q3 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 26335,
+   "fy30_debt_all_deck_tranches_paid": 26335,
+   "fy30_interest_gated": 3322,
+   "true_need": 13410,
+   "equity_need_by_year": [
+    7875,
+    4968,
+    567
+   ],
+   "fy30_ebitda_before_options": 2146
+  },
+  "Recession FY28-30": {
+   "q4fy28": -1541,
+   "FY29_gate_on_time": false,
+   "FY29_gate_first_met": "Q1 FY29",
+   "FY30_gate_on_time": false,
+   "FY30_gate_first_met": "Q2 FY30",
+   "cash_released": 11324,
+   "fy30_debt_gated": 27083,
+   "fy30_debt_all_deck_tranches_paid": 26662,
+   "fy30_interest_gated": 2915,
+   "true_need": 14282,
+   "equity_need_by_year": [
+    7473,
+    5224,
+    1585
+   ],
+   "fy30_ebitda_before_options": 369
+  },
+  "Seller revolt: core growth zero FY28": {
+   "q4fy28": -1422,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q4 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 24801,
+   "fy30_debt_all_deck_tranches_paid": 24801,
+   "fy30_interest_gated": 2435,
+   "true_need": 12486,
+   "equity_need_by_year": [
+    7404,
+    4712,
+    369
+   ],
+   "fy30_ebitda_before_options": 1585
+  },
+  "Severe A: recession + ad price war + working capital 3,556": {
+   "q4fy28": -2183,
+   "FY29_gate_on_time": false,
+   "FY29_gate_first_met": "Q2 FY29",
+   "FY30_gate_on_time": false,
+   "FY30_gate_first_met": "After FY30",
+   "cash_released": 11324,
+   "fy30_debt_gated": 40110,
+   "fy30_debt_all_deck_tranches_paid": 39689,
+   "fy30_interest_gated": 3743,
+   "true_need": 25371,
+   "equity_need_by_year": [
+    10686,
+    9100,
+    5585
+   ],
+   "fy30_ebitda_before_options": -488
+  },
+  "Severe B: ads 5% from FY28 + GST 2,000 + Ekart sale fails + rate +300bp + Minutes flat": {
+   "q4fy28": -1744,
+   "FY29_gate_on_time": false,
+   "FY29_gate_first_met": "Q1 FY29",
+   "FY30_gate_on_time": false,
+   "FY30_gate_first_met": "Q4 FY30",
+   "cash_released": 11324,
+   "fy30_debt_gated": 36387,
+   "fy30_debt_all_deck_tranches_paid": 35840,
+   "fy30_interest_gated": 4404,
+   "true_need": 22059,
+   "equity_need_by_year": [
+    10359,
+    6272,
+    5427
+   ],
+   "fy30_ebitda_before_options": -75
+  },
+  "Base": {
+   "q4fy28": -953,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q4 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q3 FY29",
+   "cash_released": 11324,
+   "fy30_debt_gated": 23337,
+   "fy30_debt_all_deck_tranches_paid": 23337,
+   "fy30_interest_gated": 2353,
+   "true_need": 11324,
+   "equity_need_by_year": [
+    7116,
+    4209,
+    0
+   ],
+   "fy30_ebitda_before_options": 2146
+  },
+  "Downside": {
+   "q4fy28": -5570,
+   "FY29_gate_on_time": false,
+   "FY29_gate_first_met": "After FY30",
+   "FY30_gate_on_time": false,
+   "FY30_gate_first_met": "After FY30",
+   "cash_released": 7116,
+   "fy30_debt_gated": 62676,
+   "fy30_debt_all_deck_tranches_paid": 57950,
+   "fy30_interest_gated": 6031,
+   "true_need": 38601,
+   "equity_need_by_year": [
+    15162,
+    12440,
+    10998
+   ],
+   "fy30_ebitda_before_options": -4698
+  },
+  "Upside": {
+   "q4fy28": 4580,
+   "FY29_gate_on_time": true,
+   "FY29_gate_first_met": "Q1 FY28",
+   "FY30_gate_on_time": true,
+   "FY30_gate_first_met": "Q2 FY28",
+   "cash_released": 11324,
+   "fy30_debt_gated": 0,
+   "fy30_debt_all_deck_tranches_paid": 0,
+   "fy30_interest_gated": 442,
+   "true_need": 1206,
+   "equity_need_by_year": [
+    1206,
+    0,
+    0
+   ],
+   "fy30_ebitda_before_options": 11962
+  }
+ },
+ "doom_loop": {
+  "Base": {
+   "no_feedback": {
+    "missed": [],
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "breakeven": "Q2 FY29",
+    "fy30_debt": 23337,
+    "fy30_interest": 2353
+   },
+   "feedback_3pts_200bp": {
+    "missed": [],
+    "q4fy29": 1105,
+    "q4fy30": 2804,
+    "breakeven": "Q2 FY29",
+    "fy30_debt": 23337,
+    "fy30_interest": 2353
+   }
+  },
+  "Ad growth stalls at 5% from FY28": {
+   "no_feedback": {
+    "missed": [
+     "FY29 gate missed",
+     "FY30 gate missed"
+    ],
+    "q4fy29": -18,
+    "q4fy30": 1145,
+    "breakeven": "Q1 FY30",
+    "fy30_debt": 30841,
+    "fy30_interest": 2903
+   },
+   "feedback_3pts_200bp": {
+    "missed": [
+     "FY29 gate missed",
+     "FY30 gate missed"
+    ],
+    "q4fy29": -280,
+    "q4fy30": 313,
+    "breakeven": "Q3 FY30",
+    "fy30_debt": 33344,
+    "fy30_interest": 4154
+   }
+  },
+  "Ad price war: reinvest 60%": {
+   "no_feedback": {
+    "missed": [
+     "FY29 gate missed",
+     "FY30 gate missed"
+    ],
+    "q4fy29": -23,
+    "q4fy30": 1342,
+    "breakeven": "Q1 FY30",
+    "fy30_debt": 31624,
+    "fy30_interest": 2985
+   },
+   "feedback_3pts_200bp": {
+    "missed": [
+     "FY29 gate missed",
+     "FY30 gate missed"
+    ],
+    "q4fy29": -235,
+    "q4fy30": 639,
+    "breakeven": "Q2 FY30",
+    "fy30_debt": 34037,
+    "fy30_interest": 4266
+   }
+  },
+  "Recession FY28-30": {
+   "no_feedback": {
+    "missed": [
+     "FY29 gate missed",
+     "FY30 gate missed"
+    ],
+    "q4fy29": -183,
+    "q4fy30": 719,
+    "breakeven": "Q1 FY30",
+    "fy30_debt": 31292,
+    "fy30_interest": 2915
+   },
+   "feedback_3pts_200bp": {
+    "missed": [
+     "FY29 gate missed",
+     "FY30 gate missed"
+    ],
+    "q4fy29": -444,
+    "q4fy30": -96,
+    "breakeven": "After FY30",
+    "fy30_debt": 33791,
+    "fy30_interest": 4170
+   }
+  },
+  "Seller revolt: core growth zero FY28": {
+   "no_feedback": {
+    "missed": [],
+    "q4fy29": 580,
+    "q4fy30": 2221,
+    "breakeven": "Q3 FY29",
+    "fy30_debt": 24801,
+    "fy30_interest": 2435
+   },
+   "feedback_3pts_200bp": {
+    "missed": [],
+    "q4fy29": 580,
+    "q4fy30": 2221,
+    "breakeven": "Q3 FY29",
+    "fy30_debt": 24801,
+    "fy30_interest": 2435
+   }
+  },
+  "Base minus 1 point of ad growth FY28": {
+   "no_feedback": {
+    "missed": [],
+    "q4fy29": 1054,
+    "q4fy30": 2747,
+    "breakeven": "Q2 FY29",
+    "fy30_debt": 23477,
+    "fy30_interest": 2361
+   },
+   "feedback_3pts_200bp": {
+    "missed": [],
+    "q4fy29": 1054,
+    "q4fy30": 2747,
+    "breakeven": "Q2 FY29",
+    "fy30_debt": 23477,
+    "fy30_interest": 2361
+   }
+  }
+ },
+ "seller_orders": {
+  "base": {
+   "B": [
+    178.9,
+    39.8
+   ],
+   "C": [
+    195.0,
+    45.06
+   ],
+   "D": [
+    145.64,
+    11.8
+   ],
+   "E": [
+    145.18,
+    25.28
+   ],
+   "F": [
+    -27.02,
+    23.07
+   ],
+   "G": [
+    -18.76,
+    30.11
+   ]
+  },
+  "tier2_zero_contribution_single_change": {
+   "ret": {
+    "now": 0.25,
+    "needed": 0.1097
+   },
+   "del": {
+    "now": 52.0,
+    "needed": 33.242
+   },
+   "vol": {
+    "now": 1.12,
+    "needed": "none in range"
+   },
+   "ship": {
+    "now": 50.0,
+    "needed": 75.009
+   },
+   "price": {
+    "now": 400.0,
+    "needed": 1132.479
+   },
+   "com": {
+    "now": 0.0,
+    "needed": 0.0625
+   },
+   "disc": {
+    "now": 0.02,
+    "needed": "none in range"
+   },
+   "ads": {
+    "now": 0.04,
+    "needed": 0.1025
+   }
+  },
+  "small_seller_zero_contribution_single_change": {
+   "ret": {
+    "now": 0.12,
+    "needed": 0.5228
+   },
+   "del": {
+    "now": 74.0,
+    "needed": 219.182
+   },
+   "vol": {
+    "now": 1.1,
+    "needed": "none in range"
+   },
+   "ship": {
+    "now": 80.0,
+    "needed": "none in range"
+   },
+   "price": {
+    "now": 1200.0,
+    "needed": "none in range"
+   },
+   "com": {
+    "now": 0.1,
+    "needed": "none in range"
+   },
+   "disc": {
+    "now": 0.035,
+    "needed": 0.1725
+   },
+   "ads": {
+    "now": 0.045,
+    "needed": "none in range"
+   }
+  },
+  "small_seller_proposed_equals_today_per_100_current_orders": {
+   "ret": {
+    "now": 0.12,
+    "needed": 0.1555
+   },
+   "del": {
+    "now": 74.0,
+    "needed": 86.784
+   },
+   "vol": {
+    "now": 1.1,
+    "needed": 1.0119
+   },
+   "ship": {
+    "now": 80.0,
+    "needed": 65.472
+   }
+  },
+  "tier2_volume_where_total_loss_equals_today": 1.5687,
+  "one_way": {
+   "G": {
+    "ret": {
+     "0.15": [
+      -5.4,
+      42.1
+     ],
+     "0.2": [
+      -12.1,
+      36.1
+     ],
+     "0.25": [
+      -18.8,
+      30.1
+     ],
+     "0.29": [
+      -24.1,
+      25.3
+     ],
+     "0.35": [
+      -32.1,
+      18.1
+     ]
+    },
+    "del": {
+     "35": [
+      -1.8,
+      30.1
+     ],
+     "45": [
+      -11.8,
+      30.1
+     ],
+     "52": [
+      -18.8,
+      30.1
+     ],
+     "60": [
+      -26.8,
+      30.1
+     ]
+    },
+    "vol": {
+     "1": [
+      -19.4,
+      30.8
+     ],
+     "1.05": [
+      -19.1,
+      30.5
+     ],
+     "1.12": [
+      -18.8,
+      30.1
+     ],
+     "1.25": [
+      -18.2,
+      29.5
+     ]
+    },
+    "ship": {
+     "40": [
+      -26.3,
+      37.6
+     ],
+     "50": [
+      -18.8,
+      30.1
+     ],
+     "60": [
+      -11.3,
+      22.6
+     ],
+     "75": [
+      -0.0,
+      11.4
+     ]
+    }
+   },
+   "E": {
+    "ret": {
+     "0.08": [
+      159.6,
+      31.0
+     ],
+     "0.12": [
+      145.2,
+      25.3
+     ],
+     "0.14": [
+      138.0,
+      22.4
+     ],
+     "0.2": [
+      116.3,
+      13.9
+     ],
+     "0.25": [
+      98.3,
+      6.8
+     ]
+    },
+    "del": {
+     "60": [
+      159.2,
+      25.3
+     ],
+     "74": [
+      145.2,
+      25.3
+     ],
+     "85": [
+      134.2,
+      25.3
+     ],
+     "100": [
+      119.2,
+      25.3
+     ]
+    },
+    "vol": {
+     "1": [
+      143.7,
+      26.7
+     ],
+     "1.05": [
+      144.5,
+      26.0
+     ],
+     "1.12": [
+      145.4,
+      25.0
+     ],
+     "1.25": [
+      146.9,
+      23.6
+     ]
+    },
+    "ship": {
+     "60": [
+      127.6,
+      42.9
+     ],
+     "70": [
+      136.4,
+      34.1
+     ],
+     "80": [
+      145.2,
+      25.3
+     ],
+     "90": [
+      154.0,
+      16.5
+     ]
+    }
+   }
+  },
+  "tier2_combinations": {
+   "returns 15%, delivery 45, shipping fee 55": [
+    5.9,
+    37.9
+   ],
+   "returns 20%, delivery 45, shipping fee 60": [
+    2.9,
+    28.1
+   ],
+   "returns 20%, delivery 47, no Flipkart discount, shipping fee 55": [
+    3.3,
+    32.1
+   ],
+   "basket 600": [
+    -13.6,
+    77.0
+   ],
+   "5% commission": [
+    -3.8,
+    15.1
+   ]
+  }
+ },
+ "seconds": 16.3
+}

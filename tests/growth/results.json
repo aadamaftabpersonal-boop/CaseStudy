@@ -1,0 +1,1591 @@
+{
+ "assumptions": {
+  "mix": {
+   "mode": [
+    0.45,
+    0.35,
+    0.2
+   ],
+   "conc": 30,
+   "note": "GMV share by segment; not disclosed. Dirichlet, roughly +/-11 points"
+  },
+  "passthrough": [
+   0,
+   0.35,
+   0.75
+  ],
+  "elasticity": [
+   1.2,
+   2.5,
+   3.9
+  ],
+  "supply": [
+   0,
+   1.0,
+   4.0
+  ],
+  "cannibal": [
+   0.2,
+   0.4,
+   0.6
+  ],
+  "margin": [
+   0.03,
+   0.04,
+   0.05
+  ],
+  "ad_new": [
+   0,
+   0.25,
+   0.5
+  ],
+  "ad_flow": [
+   0.4,
+   0.5,
+   0.7
+  ],
+  "returns": [
+   0,
+   0.5,
+   1.0
+  ],
+  "expansion": [
+   0.2,
+   0.35,
+   0.5
+  ],
+  "undercut": [
+   1.25,
+   1.75,
+   2.5
+  ]
+ },
+ "adoption_by_quarter": {
+  "Q1 FY27": 0.0,
+  "Q2 FY27": 0.0,
+  "Q3 FY27": 0.0,
+  "Q4 FY27": 0.0,
+  "Q1 FY28": 0.05,
+  "Q2 FY28": 0.05,
+  "Q3 FY28": 0.05,
+  "Q4 FY28": 0.05,
+  "Q1 FY29": 0.15,
+  "Q2 FY29": 0.3,
+  "Q3 FY29": 0.45,
+  "Q4 FY29": 0.6,
+  "Q1 FY30": 0.75,
+  "Q2 FY30": 0.9,
+  "Q3 FY30": 1.0,
+  "Q4 FY30": 1.0
+ },
+ "per_order_change_rs": {
+  "Large brand": {
+   "now": 178.9,
+   "fee": -21.2,
+   "ads": 11.8,
+   "services": 2.3,
+   "returns": 4.3,
+   "delivery": 7.0,
+   "discount": 11.9,
+   "proposed": 195.0
+  },
+  "Small seller": {
+   "now": 145.6,
+   "fee": -27.5,
+   "ads": 5.2,
+   "services": 4.1,
+   "returns": 7.1,
+   "delivery": 4.0,
+   "discount": 5.3,
+   "proposed": 143.7
+  },
+  "Tier 2+ value": {
+   "now": -27.0,
+   "fee": -7.1,
+   "ads": 2.8,
+   "services": 0.6,
+   "returns": 4.0,
+   "delivery": 6.0,
+   "discount": 0.0,
+   "proposed": -20.7
+  }
+ },
+ "calibration": {
+  "gmv_fy26": 313995.0,
+  "sheet_charges_if_applied_to_all_gmv": 53276,
+  "reported_core_fy26": 29778.0,
+  "k": [
+   0.48,
+   0.56,
+   0.64
+  ],
+  "sheet_avg_contribution": 0.0612
+ },
+ "segments_full_rollout_fy30_volumes": {
+  "Large brand": {
+   "fee_cut_pts_of_delivered_sales_sheet": 0.9,
+   "fee_cost": [
+    -1448.0,
+    -1069.0,
+    -749.0
+   ],
+   "sheet_uplift_pct": 1,
+   "treated_seller_uplift_pct": [
+    0.7,
+    1.3,
+    2.0
+   ],
+   "platform_net_uplift_pct": [
+    0.4,
+    0.8,
+    1.2
+   ],
+   "platform_net_uplift_package_pct": [
+    -0.4,
+    0.0,
+    0.5
+   ],
+   "prob_treated_uplift_reaches_sheet": 0.7134,
+   "contribution_on_extra_order_pct": [
+    3.0,
+    4.5,
+    6.2
+   ],
+   "prob_extra_order_loses_money": 0.0,
+   "net_uplift_needed_core_pct": [
+    6.0,
+    9.0,
+    14.0
+   ],
+   "net_uplift_needed_package_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "core_net": [
+    -1184.0,
+    -840.0,
+    -562.0
+   ],
+   "core_prob_positive": 0.0,
+   "returns_gain": [
+    81.0,
+    188.0,
+    315.0
+   ],
+   "discount_gain": [
+    806.0,
+    1082.0,
+    1368.0
+   ],
+   "package_net": [
+    142.0,
+    334.0,
+    548.0
+   ],
+   "package_prob_positive": 0.987
+  },
+  "Small seller": {
+   "fee_cut_pts_of_delivered_sales_sheet": 2.67,
+   "fee_cost": [
+    -2941.0,
+    -2236.0,
+    -1600.0
+   ],
+   "sheet_uplift_pct": 4,
+   "treated_seller_uplift_pct": [
+    2.0,
+    3.6,
+    5.6
+   ],
+   "platform_net_uplift_pct": [
+    1.2,
+    2.1,
+    3.4
+   ],
+   "platform_net_uplift_package_pct": [
+    0.5,
+    1.4,
+    2.6
+   ],
+   "prob_treated_uplift_reaches_sheet": 0.3962,
+   "contribution_on_extra_order_pct": [
+    7.2,
+    8.7,
+    10.4
+   ],
+   "prob_extra_order_loses_money": 0.0,
+   "net_uplift_needed_core_pct": [
+    11.0,
+    14.0,
+    18.0
+   ],
+   "net_uplift_needed_package_pct": [
+    3.0,
+    5.0,
+    8.0
+   ],
+   "core_net": [
+    -2350.0,
+    -1700.0,
+    -1146.0
+   ],
+   "core_prob_positive": 0.0,
+   "returns_gain": [
+    210.0,
+    495.0,
+    864.0
+   ],
+   "discount_gain": [
+    540.0,
+    773.0,
+    1033.0
+   ],
+   "package_net": [
+    -1025.0,
+    -537.0,
+    -108.0
+   ],
+   "package_prob_positive": 0.056
+  },
+  "Tier 2+ value": {
+   "fee_cut_pts_of_delivered_sales_sheet": 2.5,
+   "fee_cost": [
+    -1536.0,
+    -965.0,
+    -543.0
+   ],
+   "sheet_uplift_pct": 3,
+   "treated_seller_uplift_pct": [
+    1.7,
+    3.0,
+    4.6
+   ],
+   "platform_net_uplift_pct": [
+    1.0,
+    1.8,
+    2.9
+   ],
+   "platform_net_uplift_package_pct": [
+    1.0,
+    1.8,
+    2.9
+   ],
+   "prob_treated_uplift_reaches_sheet": 0.506,
+   "contribution_on_extra_order_pct": [
+    -11.5,
+    -9.9,
+    -8.2
+   ],
+   "prob_extra_order_loses_money": 1.0,
+   "net_uplift_needed_core_pct": [
+    999.0,
+    999.0,
+    999.0
+   ],
+   "net_uplift_needed_package_pct": [
+    999.0,
+    999.0,
+    999.0
+   ],
+   "core_net": [
+    -1570.0,
+    -1004.0,
+    -575.0
+   ],
+   "core_prob_positive": 0.0,
+   "returns_gain": [
+    179.0,
+    457.0,
+    890.0
+   ],
+   "discount_gain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "package_net": [
+    -961.0,
+    -485.0,
+    -172.0
+   ],
+   "package_prob_positive": 0.011
+  },
+  "All segments": {
+   "fee_only": {
+    "p10_50_90": [
+     -4976.0,
+     -4347.0,
+     -3738.0
+    ],
+    "prob_positive": 0.0
+   },
+   "no_extra_volume_core": {
+    "p10_50_90": [
+     -4659.0,
+     -4008.0,
+     -3370.0
+    ],
+    "prob_positive": 0.0
+   },
+   "no_extra_volume_package": {
+    "p10_50_90": [
+     -1846.0,
+     -909.0,
+     -30.0
+    ],
+    "prob_positive": 0.092
+   },
+   "core": {
+    "p10_50_90": [
+     -4286.0,
+     -3633.0,
+     -2993.0
+    ],
+    "prob_positive": 0.0
+   },
+   "package": {
+    "p10_50_90": [
+     -1686.0,
+     -729.0,
+     167.0
+    ],
+    "prob_positive": 0.151
+   }
+  }
+ },
+ "stress_sheet_fees_at_full_scale": {
+  "Large brand": {
+   "fee_cut_pts_of_delivered_sales_sheet": 0.9,
+   "fee_cost": [
+    -2433.0,
+    -1923.0,
+    -1439.0
+   ],
+   "sheet_uplift_pct": 1,
+   "treated_seller_uplift_pct": [
+    1.0,
+    1.7,
+    2.5
+   ],
+   "platform_net_uplift_pct": [
+    0.5,
+    1.0,
+    1.5
+   ],
+   "platform_net_uplift_package_pct": [
+    -0.2,
+    0.2,
+    0.7
+   ],
+   "prob_treated_uplift_reaches_sheet": 0.8807,
+   "contribution_on_extra_order_pct": [
+    2.6,
+    4.1,
+    5.9
+   ],
+   "prob_extra_order_loses_money": 0.0,
+   "net_uplift_needed_core_pct": [
+    13.0,
+    19.0,
+    30.0
+   ],
+   "net_uplift_needed_package_pct": [
+    3.0,
+    5.0,
+    8.0
+   ],
+   "core_net": [
+    -2147.0,
+    -1682.0,
+    -1246.0
+   ],
+   "core_prob_positive": 0.0,
+   "returns_gain": [
+    81.0,
+    189.0,
+    316.0
+   ],
+   "discount_gain": [
+    808.0,
+    1080.0,
+    1366.0
+   ],
+   "package_net": [
+    -677.0,
+    -470.0,
+    -298.0
+   ],
+   "package_prob_positive": 0.0
+  },
+  "Small seller": {
+   "fee_cut_pts_of_delivered_sales_sheet": 2.67,
+   "fee_cost": [
+    -5404.0,
+    -4033.0,
+    -2799.0
+   ],
+   "sheet_uplift_pct": 4,
+   "treated_seller_uplift_pct": [
+    2.7,
+    4.7,
+    7.1
+   ],
+   "platform_net_uplift_pct": [
+    1.6,
+    2.8,
+    4.4
+   ],
+   "platform_net_uplift_package_pct": [
+    0.9,
+    2.0,
+    3.5
+   ],
+   "prob_treated_uplift_reaches_sheet": 0.6594,
+   "contribution_on_extra_order_pct": [
+    6.1,
+    7.7,
+    9.4
+   ],
+   "prob_extra_order_loses_money": 0.0,
+   "net_uplift_needed_core_pct": [
+    24.0,
+    29.0,
+    36.0
+   ],
+   "net_uplift_needed_package_pct": [
+    14.0,
+    18.0,
+    23.0
+   ],
+   "core_net": [
+    -4698.0,
+    -3422.0,
+    -2321.0
+   ],
+   "core_prob_positive": 0.0,
+   "returns_gain": [
+    210.0,
+    497.0,
+    870.0
+   ],
+   "discount_gain": [
+    537.0,
+    774.0,
+    1037.0
+   ],
+   "package_net": [
+    -3156.0,
+    -2223.0,
+    -1461.0
+   ],
+   "package_prob_positive": 0.0
+  },
+  "Tier 2+ value": {
+   "fee_cut_pts_of_delivered_sales_sheet": 2.5,
+   "fee_cost": [
+    -2671.0,
+    -1741.0,
+    -1015.0
+   ],
+   "sheet_uplift_pct": 3,
+   "treated_seller_uplift_pct": [
+    2.3,
+    4.0,
+    6.1
+   ],
+   "platform_net_uplift_pct": [
+    1.3,
+    2.4,
+    3.7
+   ],
+   "platform_net_uplift_package_pct": [
+    1.3,
+    2.4,
+    3.7
+   ],
+   "prob_treated_uplift_reaches_sheet": 0.7682,
+   "contribution_on_extra_order_pct": [
+    -12.2,
+    -10.7,
+    -8.9
+   ],
+   "prob_extra_order_loses_money": 1.0,
+   "net_uplift_needed_core_pct": [
+    999.0,
+    999.0,
+    999.0
+   ],
+   "net_uplift_needed_package_pct": [
+    999.0,
+    999.0,
+    999.0
+   ],
+   "core_net": [
+    -2785.0,
+    -1846.0,
+    -1092.0
+   ],
+   "core_prob_positive": 0.0,
+   "returns_gain": [
+    178.0,
+    461.0,
+    890.0
+   ],
+   "discount_gain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "package_net": [
+    -2087.0,
+    -1321.0,
+    -757.0
+   ],
+   "package_prob_positive": 0.0
+  },
+  "All segments": {
+   "fee_only": {
+    "p10_50_90": [
+     -8575.0,
+     -7805.0,
+     -7030.0
+    ],
+    "prob_positive": 0.0
+   },
+   "no_extra_volume_core": {
+    "p10_50_90": [
+     -8257.0,
+     -7465.0,
+     -6669.0
+    ],
+    "prob_positive": 0.0
+   },
+   "no_extra_volume_package": {
+    "p10_50_90": [
+     -5369.0,
+     -4351.0,
+     -3428.0
+    ],
+    "prob_positive": 0.0
+   },
+   "core": {
+    "p10_50_90": [
+     -7817.0,
+     -7058.0,
+     -6318.0
+    ],
+    "prob_positive": 0.0
+   },
+   "package": {
+    "p10_50_90": [
+     -5119.0,
+     -4108.0,
+     -3194.0
+    ],
+    "prob_positive": 0.0
+   }
+  }
+ },
+ "deck_sheet_scaled_naively": 3795,
+ "generous_max_treated_uplift_pct": {
+  "Large brand": 5.6,
+  "Small seller": 16.0,
+  "Tier 2+ value": 14.1
+ },
+ "base_plan": {
+  "q4fy29": 1105,
+  "breakeven": "Q2 FY29",
+  "equity": 11324,
+  "reinvested_ads_q4fy29": 1128
+ },
+ "engine": {
+  "No reaction": {
+   "core": {
+    "q4fy29_change": [
+     -2414.0,
+     -2064.0,
+     -1724.0
+    ],
+    "q4fy29": [
+     -1309.0,
+     -959.0,
+     -619.0
+    ],
+    "breakeven_p50_path": "After FY30",
+    "prob_q4fy29_positive": 0.0,
+    "q4fy30": [
+     -1517.0,
+     -865.0,
+     -229.0
+    ],
+    "equity": [
+     15181.0,
+     15996.0,
+     16831.0
+    ]
+   },
+   "core_funded_by_ad_pot": {
+    "q4fy29_change": [
+     -1286.0,
+     -936.0,
+     -596.0
+    ],
+    "q4fy29": [
+     -181.0,
+     169.0,
+     510.0
+    ],
+    "breakeven_p50_path": "Q2 FY29",
+    "prob_q4fy29_positive": 0.734,
+    "q4fy30": [
+     -55.0,
+     597.0,
+     1233.0
+    ],
+    "equity": [
+     12844.0,
+     13596.0,
+     14384.0
+    ]
+   },
+   "package": {
+    "q4fy29_change": [
+     -951.0,
+     -443.0,
+     34.0
+    ],
+    "q4fy29": [
+     154.0,
+     662.0,
+     1139.0
+    ],
+    "breakeven_p50_path": "Q3 FY29",
+    "prob_q4fy29_positive": 0.953,
+    "q4fy30": [
+     1103.0,
+     2057.0,
+     2949.0
+    ],
+    "equity": [
+     11308.0,
+     12159.0,
+     13373.0
+    ]
+   },
+   "selective_core": {
+    "q4fy29_change": [
+     -935.0,
+     -765.0,
+     -608.0
+    ],
+    "q4fy29": [
+     170.0,
+     341.0,
+     497.0
+    ],
+    "breakeven_p50_path": "Q3 FY29",
+    "prob_q4fy29_positive": 0.994,
+    "q4fy30": [
+     1166.0,
+     1490.0,
+     1793.0
+    ],
+    "equity": [
+     12536.0,
+     12914.0,
+     13323.0
+    ]
+   },
+   "full_rollout_by_Q3FY29_core": {
+    "q4fy29_change": [
+     -3926.0,
+     -3339.0,
+     -2768.0
+    ],
+    "q4fy29": [
+     -2820.0,
+     -2233.0,
+     -1663.0
+    ],
+    "breakeven_p50_path": "After FY30",
+    "prob_q4fy29_positive": 0.0,
+    "q4fy30": [
+     -1482.0,
+     -828.0,
+     -189.0
+    ],
+    "equity": [
+     16582.0,
+     17694.0,
+     18839.0
+    ]
+   }
+  },
+  "Matching": {
+   "core": {
+    "q4fy29_change": [
+     -2481.0,
+     -2130.0,
+     -1788.0
+    ],
+    "q4fy29": [
+     -1376.0,
+     -1025.0,
+     -683.0
+    ],
+    "breakeven_p50_path": "After FY30",
+    "prob_q4fy29_positive": 0.0,
+    "q4fy30": [
+     -1732.0,
+     -1085.0,
+     -452.0
+    ],
+    "equity": [
+     15370.0,
+     16186.0,
+     17023.0
+    ]
+   },
+   "core_funded_by_ad_pot": {
+    "q4fy29_change": [
+     -1353.0,
+     -1002.0,
+     -660.0
+    ],
+    "q4fy29": [
+     -248.0,
+     103.0,
+     445.0
+    ],
+    "breakeven_p50_path": "Q2 FY29",
+    "prob_q4fy29_positive": 0.649,
+    "q4fy30": [
+     -270.0,
+     377.0,
+     1010.0
+    ],
+    "equity": [
+     13032.0,
+     13787.0,
+     14575.0
+    ]
+   },
+   "package": {
+    "q4fy29_change": [
+     -980.0,
+     -474.0,
+     1.0
+    ],
+    "q4fy29": [
+     125.0,
+     631.0,
+     1106.0
+    ],
+    "breakeven_p50_path": "Q3 FY29",
+    "prob_q4fy29_positive": 0.945,
+    "q4fy30": [
+     1015.0,
+     1952.0,
+     2834.0
+    ],
+    "equity": [
+     11322.0,
+     12249.0,
+     13457.0
+    ]
+   },
+   "selective_core": {
+    "q4fy29_change": [
+     -979.0,
+     -809.0,
+     -653.0
+    ],
+    "q4fy29": [
+     126.0,
+     296.0,
+     452.0
+    ],
+    "breakeven_p50_path": "Q3 FY29",
+    "prob_q4fy29_positive": 0.987,
+    "q4fy30": [
+     1027.0,
+     1342.0,
+     1632.0
+    ],
+    "equity": [
+     12671.0,
+     13043.0,
+     13448.0
+    ]
+   },
+   "full_rollout_by_Q3FY29_core": {
+    "q4fy29_change": [
+     -4099.0,
+     -3516.0,
+     -2946.0
+    ],
+    "q4fy29": [
+     -2993.0,
+     -2411.0,
+     -1841.0
+    ],
+    "breakeven_p50_path": "After FY30",
+    "prob_q4fy29_positive": 0.0,
+    "q4fy30": [
+     -1719.0,
+     -1072.0,
+     -439.0
+    ],
+    "equity": [
+     16893.0,
+     18007.0,
+     19146.0
+    ]
+   }
+  },
+  "Undercutting": {
+   "core": {
+    "q4fy29_change": [
+     -2532.0,
+     -2178.0,
+     -1832.0
+    ],
+    "q4fy29": [
+     -1426.0,
+     -1073.0,
+     -727.0
+    ],
+    "breakeven_p50_path": "After FY30",
+    "prob_q4fy29_positive": 0.0,
+    "q4fy30": [
+     -1901.0,
+     -1244.0,
+     -599.0
+    ],
+    "equity": [
+     15496.0,
+     16323.0,
+     17167.0
+    ]
+   },
+   "core_funded_by_ad_pot": {
+    "q4fy29_change": [
+     -1403.0,
+     -1050.0,
+     -704.0
+    ],
+    "q4fy29": [
+     -298.0,
+     55.0,
+     401.0
+    ],
+    "breakeven_p50_path": "Q2 FY29",
+    "prob_q4fy29_positive": 0.582,
+    "q4fy30": [
+     -439.0,
+     218.0,
+     863.0
+    ],
+    "equity": [
+     13158.0,
+     13924.0,
+     14721.0
+    ]
+   },
+   "package": {
+    "q4fy29_change": [
+     -1001.0,
+     -495.0,
+     -20.0
+    ],
+    "q4fy29": [
+     104.0,
+     610.0,
+     1086.0
+    ],
+    "breakeven_p50_path": "Q3 FY29",
+    "prob_q4fy29_positive": 0.938,
+    "q4fy30": [
+     948.0,
+     1883.0,
+     2763.0
+    ],
+    "equity": [
+     11330.0,
+     12308.0,
+     13517.0
+    ]
+   },
+   "selective_core": {
+    "q4fy29_change": [
+     -1016.0,
+     -844.0,
+     -685.0
+    ],
+    "q4fy29": [
+     90.0,
+     261.0,
+     420.0
+    ],
+    "breakeven_p50_path": "Q3 FY29",
+    "prob_q4fy29_positive": 0.975,
+    "q4fy30": [
+     906.0,
+     1227.0,
+     1526.0
+    ],
+    "equity": [
+     12761.0,
+     13143.0,
+     13552.0
+    ]
+   },
+   "full_rollout_by_Q3FY29_core": {
+    "q4fy29_change": [
+     -4235.0,
+     -3643.0,
+     -3063.0
+    ],
+    "q4fy29": [
+     -3130.0,
+     -2538.0,
+     -1958.0
+    ],
+    "breakeven_p50_path": "After FY30",
+    "prob_q4fy29_positive": 0.0,
+    "q4fy30": [
+     -1905.0,
+     -1248.0,
+     -603.0
+    ],
+    "equity": [
+     17101.0,
+     18232.0,
+     19385.0
+    ]
+   }
+  },
+  "pilot_only_5pct_core": {
+   "q4fy29_change": [
+    -193.0,
+    -164.0,
+    -135.0
+   ],
+   "q4fy29": [
+    912.0,
+    942.0,
+    970.0
+   ],
+   "breakeven_p50_path": "Q2 FY29",
+   "prob_q4fy29_positive": 1.0,
+   "q4fy30": [
+    2590.0,
+    2623.0,
+    2655.0
+   ],
+   "equity": [
+    11588.0,
+    11642.0,
+    11719.0
+   ]
+  }
+ },
+ "annual_core_no_reaction": {
+  "FY28": [
+   -180.0,
+   -154.0,
+   -128.0
+  ],
+  "FY29": [
+   -1526.0,
+   -1307.0,
+   -1094.0
+  ],
+  "FY30": [
+   -3995.0,
+   -3402.0,
+   -2826.0
+  ]
+ },
+ "payoff_matrix_fy29_core": {
+  "Hold / Hold": {
+   "Flipkart": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Amazon": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Meesho": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Hold / Match": {
+   "Flipkart": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Amazon": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Meesho": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Hold / Undercut": {
+   "Flipkart": [
+    -417.0,
+    -239.0,
+    -123.0
+   ],
+   "Amazon": [
+    -1566.0,
+    -1194.0,
+    -891.0
+   ],
+   "Meesho": [
+    -570.0,
+    -434.0,
+    -324.0
+   ]
+  },
+  "Selective / Hold": {
+   "Flipkart": [
+    -1456.0,
+    -1162.0,
+    -884.0
+   ],
+   "Amazon": [
+    -80.0,
+    -46.0,
+    -24.0
+   ],
+   "Meesho": [
+    -29.0,
+    -17.0,
+    -9.0
+   ]
+  },
+  "Selective / Match": {
+   "Flipkart": [
+    -1593.0,
+    -1309.0,
+    -1048.0
+   ],
+   "Amazon": [
+    -870.0,
+    -732.0,
+    -602.0
+   ],
+   "Meesho": [
+    -316.0,
+    -266.0,
+    -219.0
+   ]
+  },
+  "Selective / Undercut": {
+   "Flipkart": [
+    -1715.0,
+    -1425.0,
+    -1154.0
+   ],
+   "Amazon": [
+    -1652.0,
+    -1285.0,
+    -986.0
+   ],
+   "Meesho": [
+    -601.0,
+    -467.0,
+    -359.0
+   ]
+  },
+  "Across the board / Hold": {
+   "Flipkart": [
+    -3862.0,
+    -3273.0,
+    -2697.0
+   ],
+   "Amazon": [
+    -209.0,
+    -124.0,
+    -66.0
+   ],
+   "Meesho": [
+    -76.0,
+    -45.0,
+    -24.0
+   ]
+  },
+  "Across the board / Match": {
+   "Flipkart": [
+    -4075.0,
+    -3492.0,
+    -2922.0
+   ],
+   "Amazon": [
+    -2190.0,
+    -1909.0,
+    -1639.0
+   ],
+   "Meesho": [
+    -796.0,
+    -694.0,
+    -596.0
+   ]
+  },
+  "Across the board / Undercut": {
+   "Flipkart": [
+    -4243.0,
+    -3651.0,
+    -3070.0
+   ],
+   "Amazon": [
+    -4208.0,
+    -3352.0,
+    -2643.0
+   ],
+   "Meesho": [
+    -1530.0,
+    -1219.0,
+    -961.0
+   ]
+  }
+ },
+ "payoff_matrix_fy29_package": {
+  "Hold / Hold": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Hold / Match": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Hold / Undercut": [
+   -417.0,
+   -239.0,
+   -123.0
+  ],
+  "Selective / Hold": [
+   -385.0,
+   -92.0,
+   187.0
+  ],
+  "Selective / Match": [
+   -462.0,
+   -179.0,
+   85.0
+  ],
+  "Selective / Undercut": [
+   -536.0,
+   -248.0,
+   24.0
+  ],
+  "Across the board / Hold": [
+   -1519.0,
+   -657.0,
+   150.0
+  ],
+  "Across the board / Match": [
+   -1607.0,
+   -763.0,
+   33.0
+  ],
+  "Across the board / Undercut": [
+   -1673.0,
+   -831.0,
+   -38.0
+  ]
+ },
+ "share_of_uplift_surviving": {
+  "match": [
+   0.27,
+   0.35,
+   0.43
+  ],
+  "undercut": [
+   -0.46,
+   -0.18,
+   0.06
+  ]
+ },
+ "best_response_sensitivity": {
+  "demand response x1, contribution 4%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x1, contribution 6%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x1, contribution 8%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x2, contribution 4%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x2, contribution 6%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x2, contribution 8%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x3, contribution 4%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x3, contribution 6%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x3, contribution 8%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x4, contribution 4%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x4, contribution 6%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x4, contribution 8%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x5, contribution 4%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x5, contribution 6%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x5, contribution 8%": {
+   "Hold": "Selective",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  },
+  "demand response x6, contribution 4%": {
+   "Hold": "Hold",
+   "Match": "Hold",
+   "Undercut": "Hold"
+  },
+  "demand response x6, contribution 6%": {
+   "Hold": "Selective",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  },
+  "demand response x6, contribution 8%": {
+   "Hold": "Selective",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  },
+  "demand response x8, contribution 4%": {
+   "Hold": "Selective",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  },
+  "demand response x8, contribution 6%": {
+   "Hold": "Selective",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  },
+  "demand response x8, contribution 8%": {
+   "Hold": "Selective",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  },
+  "demand response x10, contribution 4%": {
+   "Hold": "Selective",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  },
+  "demand response x10, contribution 6%": {
+   "Hold": "Selective",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  },
+  "demand response x10, contribution 8%": {
+   "Hold": "Across the board",
+   "Match": "Hold",
+   "Undercut": "Selective"
+  }
+ },
+ "best_response_prob_hold_beats_across": {
+  "Hold": 1.0,
+  "Match": 1.0,
+  "Undercut": 1.0
+ },
+ "rival_best_reply_to_across": {
+  "Amazon": "Hold",
+  "Meesho": "Hold"
+ },
+ "point_case": {
+  "Large brand": {
+   "fee_cost_pct_gmv": 0.47,
+   "ads_pct": 0.059,
+   "returns_pct": 0.086,
+   "discount_pct": 0.47,
+   "contribution_extra_pct": 4.57,
+   "core_net": -885,
+   "package_net": 314
+  },
+  "Small seller": {
+   "fee_cost_pct_gmv": 1.28,
+   "ads_pct": 0.054,
+   "returns_pct": 0.294,
+   "discount_pct": 0.44,
+   "contribution_extra_pct": 8.74,
+   "core_net": -1865,
+   "package_net": -696
+  },
+  "Tier 2+ value": {
+   "fee_cost_pct_gmv": 0.99,
+   "ads_pct": 0.089,
+   "returns_pct": 0.498,
+   "discount_pct": 0.0,
+   "contribution_extra_pct": -9.86,
+   "core_net": -1020,
+   "package_net": -508
+  }
+ },
+ "drivers_rank_corr_core": {
+  "k": -0.72,
+  "passthrough": 0.1,
+  "elasticity": 0.06,
+  "supply": 0.24,
+  "cannibal": -0.06,
+  "margin": 0.06,
+  "ad_new": 0.27
+ },
+ "coverage_test": {
+  "Large brand": {
+   "coverage": [
+    0.41,
+    0.69,
+    0.98
+   ],
+   "prob_covers": 0.088,
+   "coverage_full_savings": [
+    1.01,
+    1.16,
+    1.36
+   ],
+   "treated_uplift_needed_no_savings": [
+    10.0,
+    15.0,
+    24.0
+   ],
+   "treated_uplift_needed_at_realised_savings": [
+    2.0,
+    7.0,
+    14.0
+   ],
+   "treated_uplift_needed_full_savings": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "rs_per_order": {
+    "fee_cost": [
+     10.2,
+     11.8,
+     13.5
+    ],
+    "savings": [
+     4.0,
+     7.2,
+     10.4
+    ],
+    "extra_volume": [
+     0.4,
+     0.8,
+     1.5
+    ]
+   }
+  },
+  "Small seller": {
+   "coverage": [
+    0.37,
+    0.59,
+    0.83
+   ],
+   "prob_covers": 0.016,
+   "coverage_full_savings": [
+    0.81,
+    0.95,
+    1.13
+   ],
+   "treated_uplift_needed_no_savings": [
+    18.0,
+    24.0,
+    32.0
+   ],
+   "treated_uplift_needed_at_realised_savings": [
+    9.0,
+    15.0,
+    22.0
+   ],
+   "treated_uplift_needed_full_savings": [
+    2.0,
+    6.0,
+    10.0
+   ],
+   "rs_per_order": {
+    "fee_cost": [
+     13.3,
+     15.4,
+     17.5
+    ],
+    "savings": [
+     3.1,
+     6.2,
+     9.3
+    ],
+    "extra_volume": [
+     1.5,
+     2.8,
+     4.6
+    ]
+   }
+  },
+  "Tier 2+ value": {
+   "coverage": [
+    0.51,
+    1.21,
+    1.94
+   ],
+   "prob_covers": 0.648,
+   "coverage_full_savings": [
+    2.16,
+    2.48,
+    2.88
+   ],
+   "treated_uplift_needed_no_savings": [
+    999.0,
+    999.0,
+    999.0
+   ],
+   "treated_uplift_needed_at_realised_savings": [
+    999.0,
+    999.0,
+    999.0
+   ],
+   "treated_uplift_needed_full_savings": [
+    999.0,
+    999.0,
+    999.0
+   ],
+   "rs_per_order": {
+    "fee_cost": [
+     3.4,
+     4.0,
+     4.5
+    ],
+    "savings": [
+     2.6,
+     5.4,
+     8.1
+    ],
+    "extra_volume": [
+     -0.9,
+     -0.5,
+     -0.3
+    ]
+   }
+  }
+ },
+ "max_adoption_the_ad_pot_can_fund_pct": {
+  "Q4 FY28": [
+   23.0,
+   27.0,
+   33.0
+  ],
+  "Q4 FY29": [
+   29.0,
+   34.0,
+   42.0
+  ],
+  "Q4 FY30": [
+   34.0,
+   40.0,
+   49.0
+  ]
+ },
+ "ad_pot": [
+  793,
+  1128,
+  1462
+ ],
+ "mix_sensitivity_core_and_package": {
+  "[0.55, 0.3, 0.15]": [
+   [
+    -4072.0,
+    -3443.0,
+    -2834.0
+   ],
+   [
+    -1430.0,
+    -557.0,
+    266.0
+   ]
+  ],
+  "[0.35, 0.4, 0.25]": [
+   [
+    -4484.0,
+    -3809.0,
+    -3137.0
+   ],
+   [
+    -1911.0,
+    -895.0,
+    111.0
+   ]
+  ],
+  "[0.4, 0.3, 0.3]": [
+   [
+    -4453.0,
+    -3775.0,
+    -3121.0
+   ],
+   [
+    -1987.0,
+    -960.0,
+    22.0
+   ]
+  ]
+ }
+}

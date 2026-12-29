@@ -1,0 +1,8 @@
+__pycache__/
+~$*
+# text and page images of the pre-case (its copyright notice forbids reproduction)
+tests/audit/pdf.txt
+tests/audit/p12.png
+tests/audit/p17.png
+# team practice notes
+Judges_questions_and_answers.docx
