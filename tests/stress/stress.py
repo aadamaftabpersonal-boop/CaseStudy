@@ -74,7 +74,7 @@ Y3=(28,29,30); FM={**F,'mdem':1.0}
 def rec(p): return {**p,**{f'core{y}':p[f'core{y}']/2 for y in Y3},**{f'ads{y}':p[f'ads{y}']-.08 for y in Y3}}
 W=dict(wc27=3556,wc28=3556,wc29=3556,wc30=3556); st5={f'ads{y}':.05 for y in Y3}; GSTX=2000/F['gst']
 SC={'Ad growth stalls at 5% from FY28':(mod(**st5),F),'Ad growth 5% from FY27 too':(mod(**{k:.05 for k in AD}),F),'Ad price war: reinvest 60%':(mod(reinv=.6),F),'GST demand 2,000 paid FY28':(mod(gsth=GSTX),F),
-'Minutes orders per store flat':(mod(og=0),F),'Minutes all stores at metro breakeven (1,300)':(mod(mshare=1.0),FM),'Working capital 3,556 every year':(mod(**W),F),'Ekart stake sale fails':(mod(eks=0),F),'Ekart sold at 0.5x':(mod(ekm=.5),F),'Cleartrip fix fails':(mod(clr=0),F),'Interest rate +300bp':(mod(rate=B['rate']+.03),F),'Recession FY28-30':(rec(B),F),'Seller revolt: core growth zero FY28':(mod(core28=0),F),
+'Minutes orders per store flat':(mod(og=0),F),'Minutes all stores at metro breakeven (1,300)':(mod(mshare=1.0),FM),'Working capital 3,556 every year':(mod(**W),F),'Ekart 20% stake sold':(mod(eks=.2),F),'Ekart sold at 0.5x':(mod(ekm=.5),F),'Cleartrip fix fails':(mod(clr=0),F),'Interest rate +300bp':(mod(rate=B['rate']+.03),F),'Recession FY28-30':(rec(B),F),'Seller revolt: core growth zero FY28':(mod(core28=0),F),
 'Severe A: recession + ad price war + working capital 3,556':({**rec(B),**W,'reinv':.6},F),'Severe B: ads 5% from FY28 + GST 2,000 + Ekart sale fails + rate +300bp + Minutes flat':(mod(**st5,gsth=GSTX,eks=0,rate=.13,og=0),F)}
 R['scenarios']={}; M={}
 for n,(p,FF) in SC.items():

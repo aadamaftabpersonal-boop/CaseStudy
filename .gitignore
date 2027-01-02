@@ -4,3 +4,8 @@ __pycache__/
 tests/audit/pdf.txt
 tests/audit/p12.png
 tests/audit/p17.png
+# submission copies carry team details; case text and other people's notes stay local
+submission/
+ICC27_Pre-Case.pdf
+case.md
+friend_*

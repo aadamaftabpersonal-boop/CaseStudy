@@ -17,7 +17,7 @@ x=float(r['runrate_before'][15]); ex=x-Y[3]['debt']*B['rate']-B['capex']-B['gate
 print('cash rate at Q4 FY30 exit',round(ex),'needed run-rate for zero',round(x-ex),'debt/EBITDA',round(Y[3]['debt']/x,1),'base rr',[round(float(v)) for v in r['runrate_before']])
 # simulation, headline case
 n=100_000; z=mc.draw(n,77,1.); f,p,g=mc.params(z,'pert',True,True); q=run(f,p,C,plan=True); rb=q['runrate_before']; eq=q['equity'].sum(0); D=q['equity']
-eqb=11324.4; P80=float(np.percentile(eq,80)); print('P80',P80,'rr q',np.percentile(rb[11],[10,50,90]).round())
+eqb=float(r['equity'].sum()); P80=float(np.percentile(eq,80)); print('P80',P80,'rr q',np.percentile(rb[11],[10,50,90]).round())
 # gates: late FY28 money needs loss <3000 (tested on Q2 FY28); FY29 money needs loss <1500 (tested on Q4 FY28)
 g1=rb[5]>-3000; g2=rb[7]>-1500; O['gate_late_fy28']=float(g1.mean()); O['gate_fy29']=float(g2.mean()); O['both']=float((g1&g2).mean())
 O['need_if_both_pass']=[float(v) for v in np.percentile(eq[g1&g2],[50,80])]; O['need_if_missed']=[float(v) for v in np.percentile(eq[~(g1&g2)],[50,80])]
@@ -25,7 +25,7 @@ O['be_q4fy29_if_pass']=float((breakeven(rb)<=11)[g1&g2].mean()); O['be_q4fy29_if
 # standby line: what part of the need above the base amount do the three named events explain?
 def eqs(**k):
     pp={**p,**k}; return run(f,pp,C,plan=True)['equity'].sum(0)
-base=dict(gsth=0*p['gsth'],ekm=np.maximum(p['ekm'],B['ekm']),eks=np.maximum(p['eks'],B['eks']),**{f'wc{y}':np.minimum(p[f'wc{y}'],B[f'wc{y}']) for y in (27,28,29,30)})
+base=dict(gsth=0*p['gsth'],**{f'wc{y}':np.minimum(p[f'wc{y}'],B[f'wc{y}']) for y in (27,28,29,30)})
 wo=eqs(**base); m=(eq>eqb); inb=m&(eq<=P80); expl=np.minimum(eq-wo,eq-eqb)
 O['share_cases_above_base']=float(m.mean()); O['standby_need_mean']=float((np.minimum(eq,P80)-eqb)[m].mean()); O['share_explained_by_named_events']=float(np.clip(expl[m],0,None).sum()/(eq[m]-eqb).sum()); O['share_cases_fully_explained']=float((wo[m]<=eqb).mean()); O['band_fully_explained']=float((wo[inb]<=eqb).mean())
 for k,v in (('Weaker trading',None),): pass

@@ -68,7 +68,7 @@ a('servm','Margin on optional services','%',.30,.40,.50,'Assumption',P)
 a('frt','Freight productivity from FY28','% p.a.',.015,.03,.045,'Ekart freight cost fell 17% in FY26 (p.15); further gains assumed much smaller',P)
 a('ovh','Overhead savings at full ramp','₹ cr p.a.',200,400,600,'Overhead base not disclosed; ramps over 4 quarters from Q1 FY28')
 sec('Portfolio actions')
-a('clr','Cleartrip EBITDA loss removed by partnering or divesting','%',.4,.7,.9,'Ramps over 4 quarters from Q3 FY28; Adani held 20% at March 2025',P)
+a('clr','Cleartrip EBITDA loss removed by partnering or divesting','%',.4,.7,.9,'Majority sale, ramped over 4 quarters from Q3 FY28. 30% is left in for handover costs and our remaining share. No sale price counted: net worth is -3,066. Adani held 20% at March 2025',P)
 a('sup','super.money marketing cut','%',.25,.5,.65,'Marketing exceeds revenue (p.15); ramps over 4 quarters from Q1 FY28',P)
 a('mynf','Myntra EBITDA loss closed','%',.3,.6,.9,'Shared back end; ramps over 8 quarters from Q1 FY28',P)
 sec('Minutes')
@@ -96,7 +96,7 @@ a('capex','Capex excluding Minutes','₹ cr p.a.',1500,1200,1000,'Not in the cas
 a('esop','Employee stock buybacks','₹ cr p.a.',300,300,300,'July 2026 round was 235 (p.19); allows a small window for former staff')
 a('stk','Minority stakes sold in FY27','₹ cr',100,300,500,'Shadowfax July sale plus Arvind Youth (135); under 200 of listed stakes remain')
 a('ekm','Ekart value, multiple of revenue','x',.5,1.0,1.5,'Ecom Express sold at 0.5x; Delhivery trades near 2.8x; Ekart is 69% dependent on Flipkart',N1)
-a('eks','Ekart stake sold in FY30','%',.15,.20,.25,'Minority sale only after four profitable quarters without other income; freight gains alone pass that test in Q2 FY30',P)
+a('eks','Ekart stake sold in FY30','%',0,0,0,'Zero on purpose: the plan keeps Ekart, which earns 69% of revenue from Flipkart and carries 85-90% of deliveries. A 20% sale would be a bonus of about 2,640 to repay debt',P)
 a('gsth','Share of GST exposure paid in FY28','%',1,0,0,'Downside assumes the full midpoint is paid',P)
 a('mincash','Minimum cash held','₹ cr',4000,4000,4000,'Close to the FY26 balance')
 SC=['Downside','Base','Upside']; COL=dict(zip(SC,'CDE'))
@@ -139,7 +139,7 @@ put(M,f'A{r}','Store counts: 1,000 in June and about 1,200 in September 2026 (p.
 K=sheet('Customer','Customer programme: cost and payoff by feature','₹ crore, base case at full ramp. GMV uplift figures are targets to test in pilots, not forecasts from the case.',[48,16,16,16,18,16,16,50,14])
 put(K,'A4','Flipkart GMV estimate (midpoint)'); put(K,'B4',f"={CF['mktlo']}*{CF['share']}",N0)
 head(K,6,['Feature','One-off build','Running cost p.a.','GMV uplift','Contribution p.a.','Net gain p.a.','Payback (years)','What it does','Include? (1/0)'])
-for i,x in enumerate([('Launch: demand planning by pincode',100,60,.006,'Extends Flipkart\'s own planning system; recommends stock placement to sellers. Freight and stock gains are counted elsewhere'),('Launch: optional shared login and SuperCoins',120,40,.005,'Consent-based; measured on repeat orders across apps'),('Pilot: AI-assisted refunds and returns',20,20,.0005,'About 5% of users, with abuse limits and a control group'),('Pilot: regional-language voice shopping',20,15,.0004,'Extends Hindi and English voice search in three states')],7):
+for i,x in enumerate([('Launch: demand planning by pincode',100,60,.006,'Extends Flipkart\'s own planning system; recommends stock placement to sellers. Freight and stock gains are counted elsewhere'),('Launch: one rewards plan (SuperCoins and Black)',120,40,.005,'One optional login, with consent; measured on repeat orders across apps'),('Launch: one return and refund tracker',20,20,.0005,'One screen for Flipkart, Myntra and Minutes: pickup, refund, replacement. Fewer support calls are not counted'),('Launch: better product details and size help',20,15,.0004,'Brings Myntra\'s existing size tool to Flipkart fashion, with buyer photos. Fewer returns are not counted')],7):
     put(K,f'A{i}',x[0]); put(K,f'B{i}',x[1],N0,'in'); put(K,f'C{i}',x[2],N0,'in'); put(K,f'D{i}',x[3],'0.00%','in')
     put(K,f'E{i}',f"=$B$4*D{i}*{as_('gm','Base')}*{as_('cust','Base')}",N0); put(K,f'F{i}',f'=E{i}-C{i}',N0); put(K,f'G{i}',f'=IF(F{i}>0,B{i}/F{i},"No payback")','0.0'); put(K,f'H{i}',x[4],wrap=True); put(K,f'I{i}',1,'0','in').fill=PatternFill('solid',fgColor='FFFFCC')
 put(K,'A11','Total of included features')
@@ -150,16 +150,16 @@ for c,s in zip('BCD',SC): put(K,f'{c}14',f"=$B$4*$D$11*{as_('gm',s)}*{as_('cust'
 put(K,'A15','GMV uplift needed to cover running costs (base)'); put(K,'B15',f"=C11/(B4*{as_('gm','Base')})",'0.0%')
 head(K,18,['Test for each feature','Extra sales needed','Extra sales assumed'])
 for i in range(7,11): put(K,f'A{i+12}',f'=A{i}'); put(K,f'B{i+12}',f"=C{i}/($B$4*{as_('gm','Base')})",'0.00%'); put(K,f'C{i+12}',f'=D{i}','0.00%')
-put(K,'A24','Two launches: net gain p.a.'); put(K,'B24','=F7+F8',N0); put(K,'A25','Two pilots: net gain p.a.'); put(K,'B25','=F9+F10',N0)
+put(K,'A24','Planning and rewards: net gain p.a.'); put(K,'B24','=F7+F8',N0); put(K,'A25','Return tracker and size help: net gain p.a.'); put(K,'B25','=F9+F10',N0)
 # ---------- Unit economics
 U=sheet('Seller orders','Seller economics: three sample orders','₹ per order. Illustrative orders built from assumptions; commission rates sit inside the ranges on p.5-6. GST left out.',[54]+[14]*6+[48])
 head(U,4,['Inputs','Large brand\nnow','Large brand\nproposed','Small seller\nnow','Small seller\nproposed','Tier 2+ value\nnow','Tier 2+ value\nproposed','Note'])
 U.row_dimensions[4].height=30
 ui=[('Selling price (₹)',(2500,2500,1200,1200,400,400),N0,'Electronics; home and kitchen; fashion'),('Seller product cost',(.8,.8,.68,.68,.62,.62),P,'Assumption'),
 ('Commission',(.07,.065,.11,.10,0,0),P,'p.5: electronics 5-9%, home 8-14%; fashion zero (p.6)'),('Fixed fee (₹)',(65,60,65,50,18,15),N0,'Gold-tier estimates from a seller site; official card needs a login'),('Collection fee',(.02,.02,.02,.02,.025,.02),P,'p.5: about 2% prepaid, 2-3% cash on delivery'),
-('Shipping fee (₹)',(85,80,85,80,55,50),N0,'Seller-site and Amazon Easy Ship rates; not official Flipkart rates'),('Advertising spend, % of sales',(.03,.035,.04,.045,.03,.04),P,'Optional'),('Optional services, % of sales',(0,.0025,0,.01,0,.005),P,'Optional'),('Success fee on extra sales',(0,0,0,.015,0,.02),P,'"Pay when you grow". Kept below the seller profit on each extra order'),
+('Shipping fee (₹)',(85,80,85,80,55,50),N0,'Seller-site and Amazon Easy Ship rates; not official Flipkart rates'),('Advertising spend, % of sales',(.03,.035,.04,.045,.03,.04),P,'Optional'),('Optional services, % of sales',(0,.0025,0,.01,0,.005),P,'Optional'),('Success fee on extra sales',(0,0,0,0,0,0),P,'Dropped: the case asks us not to rely on more seller charges. Kept at zero so it can be tested'),
 ('Undelivered and returned orders',(.06,.05,.14,.12,.29,.26),P,'Fashion: 12% undelivered + 17% returned (ClickPost). Moving 20 in 100 orders from cash to prepaid could cut undelivered by about 4, but Meesho saw less in practice, so 3 is used'),('Seller cost per return (₹)',(120,120,100,100,60,60),N0,'Assumption'),('Order volume index',(1,1.01,1,1.04,1,1.03),'0.00','Mid-point of the range that price studies and rival evidence support (tests/growth). Needs a pilot'),
-('Flipkart delivery cost (₹)',(95,88,78,74,58,52),N0,'Lower through brand-held stock and batching'),('Flipkart payment cost',(.01,)*6,P,'Assumption'),('Flipkart cost per return (₹)',(110,110,80,80,55,55),N0,'Assumption'),('Flipkart support and packaging (₹)',(25,25,18,18,12,12),N0,'Assumption'),
+('Flipkart delivery cost (₹)',(95,88,78,74,58,52),N0,'Lower through brand-held stock and shared pickups from nearby sellers'),('Flipkart payment cost',(.01,)*6,P,'Assumption'),('Flipkart cost per return (₹)',(110,110,80,80,55,55),N0,'Assumption'),('Flipkart support and packaging (₹)',(25,25,18,18,12,12),N0,'Assumption'),
 ('Flipkart-funded discount',(.04,.035,.04,.035,.02,.02),P,'Assumption'),('Cost of optional services, % of their revenue',(.6,)*6,P,'Matches 40% base margin')]
 for i,(t,v,f,n) in enumerate(ui,5):
     put(U,f'A{i}',t); put(U,f'H{i}',n)
@@ -365,6 +365,11 @@ if os.path.exists('tests/growth/results.json') and os.path.exists('tests/downsid
     kj=json.load(open('tests/committee.json'))
     blk(['Keep or leave Minutes (base case)','Breakeven','Q4 FY29 run-rate','Equity','Cash rate as FY30 ends'],[(k,v['breakeven'],v['q4fy29'],v['equity'],v['exit_cash']) for k,v in kj['leave'].items()])
     blk(['Funding milestones in the simulation','Share of cases','Breakeven by Q4 FY29','Equity, middle case','Equity, 80% of cases'],[(a_,f'{x_:.0%}',f'{y_:.0%}',*z_) for a_,x_,y_,z_ in (('Both milestones met',kj['both'],kj['be_q4fy29_if_pass'],kj['need_if_both_pass']),('At least one missed',1-kj['both'],kj['be_q4fy29_if_missed'],kj['need_if_missed']))])
+    tj=json.load(open('tests/team.json'))
+    blk(['If Walmart pays less (base case)','Equity paid','FY30 debt','FY30 interest','Highest debt'],[(k,v['paid'],v['debt30'],v['interest30'],v['peak']) for k,v in tj['walmart'].items()])
+    blk(['Self-help steps if Walmart says no, added one by one','Breakeven','Q4 FY29 run-rate','Cash gap left'],[(k,v['breakeven'],v['q4fy29'],v['equity']) for k,v in tj['selfhelp'].items()])
+    blk(['Portfolio choices tested','Breakeven','Q4 FY29 run-rate','Equity'],[(k,v['breakeven'],v['q4fy29'],v['equity']) for k,v in tj['choices'].items()])
+    blk(['Promise rule for every seller, loan guarantee, and two shocks together','Breakeven','Q4 FY29 run-rate','Equity'],[(k,v['breakeven'],v['q4fy29'],v['equity']) for k,v in tj['proof'].items()])
     nm={'none':'Downside with no response','+stores':'Stop openings and close 15% more stores','+cleartrip':'Faster Cleartrip exit','+reinvest':'Cut ad reinvestment from 40% to 30%','+overhead':'Raise overhead savings from 200 to 400','+capex':'Cut other capital spending 15%, then 30%','+buyback':'Halve staff buybacks from FY29','+exit':'Hand over or close Minutes (replaces the store step)'}
     blk(['Downside response, cumulative, starting Q3 FY28','Q4 FY29 run-rate','Q4 FY30 run-rate','FY30 debt, no equity','Equity to hold debt'],[(nm[k],v['rr29'],v['rr30'],v['debt30'],v['equity']) for k,v in dj['downside'].items()])
 if os.path.exists('tests/mc/results.json') and 'stamp' in mcr:
